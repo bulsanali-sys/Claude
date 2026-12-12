@@ -1,170 +1,335 @@
 # Örnek kurumlar: Kumrulu Kur'an Kursu (Fatih/İstanbul) ve benzer "hafızlık sonrası klasik medrese" programları
 
-**Engellenen hostlar (12 Aralık 2026'da bu oturumda erişilemedi):**
-- `kumrulukurankursu.com`, `www.kumrulukurankursu.com`: curl'de proxy 403 (connect_rejected). WebFetch'te de "getaddrinfo ENOTFOUND", yani izin verilen alanların dışında.
-- `imamibuharikurankursu.com`: curl, proxy 403.
-- `www.hudayivakfi.org`: curl, proxy 403.
-- `islamveihsan.com`: curl, proxy 403.
-- `istanbul.diyanet.gov.tr`: curl, proxy 403.
-- `www.diyanethaber.com.tr`: curl, proxy 403.
+**Engellenen hostlar (son durum: 12 Aralık 2026):**
+- **Artık erişilebiliyor.** İlk turda proxy'nin 403 ile reddettiği hostlar ağ ayarına eklendikten sonra `curl` ile tam metin olarak okundu: `kumrulukurankursu.com`, `www.imamibuharikurankursu.com`, `www.hudayivakfi.org`, `www.islamveihsan.com`, `istanbul.diyanet.gov.tr`, `www.diyanethaber.com.tr`.
+  - Kumrulu sitesinde sitemap'teki 37 URL'nin 30'u indirildi.
+  - İmam-ı Buhari için ana sayfa, iki müfredat görseli (PNG) ve tanıtım kataloğu (PDF) indirildi.
+  - İndirilen dosyalar: `/tmp/claude-0/s/684093451004/scratchpad/dl_kumrulu/`
+- **Bu turda denenmedi.** Aşağıdaki hostlar izin listesinde olmadığı için denenmedi. Bunlardan gelen bilgiler hâlâ yalnızca arama özetine dayanıyor:
+  - `ilam.org.tr`, `www.milligazete.com.tr`, `www.cumhuriyet.com.tr`
+  - `www.yenisafak.com`, `www.risalehaber.com`, `yandex.com.tr`
+  - `hgev.org.tr`, `www.ismailaga.org.tr`
+  - `hikem.org.tr`, `kevseriyye.org`, `www.haber46.com.tr`, `www.dinibulten.com`
 
-**Kaynak notu (okurken önemli):** Hiçbir sayfa doğrudan indirilemedi. Aşağıdakilerin hepsi WebSearch sonuç bağlantılarından ve arama motorunun bu sayfalardan aktardığı alıntı ve özetlerden derlendi. Tırnak içindeki ifadeler arama motorunun aktardığı parçalardır. Kelimesi kelimesine doğruluklarını kaynak sayfada teyit etmek gerekir. Her maddede bilginin **kurumun kendi beyanı** mı yoksa **üçüncü taraf** mı olduğu belirtildi. "Kumrulu" adı başka yerlerle karışabilir: Diyarbakır/Bismil'de Kumrulu adlı bir köy var ([Wikipedia](https://en.wikipedia.org/wiki/Kumrulu,_Bismil)), Ordu'da da "Kumru" ilçesi var ([Ordu Kumru Müftülüğü](https://ordu.diyanet.gov.tr/kumru/sayfalar/contentdetail.aspx?MenuCategory=Kurumsal&ContentId=918)). Konu edilen kurum ise İstanbul Fatih'tedir.
+**Kaynak notu:** Aşağıda "(tam metin)" diye işaretli maddeler, sayfanın kendisi indirilip okunarak doğrulandı. "(arama özeti)" diye işaretli maddeler doğrudan okunamadı. Her maddede bilginin **kurumun kendi beyanı** mı yoksa **üçüncü taraf/resmî kaynak** mı olduğu belirtildi.
 
 ## S1. Kumrulu Kur'an Kursu: kimlik, konum, hukuki statü, öğretmenler, öğrenci sayısı, ücret
 
 ### Takeaway
-Kurum kendini "Kumrulu Erkek Kur'an Kursu" olarak tanıtıyor. Fatih, Atikali Mah. Çarşamba Sok. No:12'de, 2003'te kurulmuş. Osmanlı medrese geleneğini sürdürme iddiasında; yatılı ve ücretsiz bir hafızlık + İslami ilimler kurumu. Sitesinde ve bulunan haberlerde, kursun hangi müftülüğe bağlı resmî kurs olduğunu ya da hangi vakıf/derneğe ait olduğunu açıkça teyit eden bir bilgi bulunamadı. Yani "Diyanet/müftülük bağlantılı" nitelemesi bu araştırmada doğrulanamadı.
+"Kumrulu Erkek Kur'an Kursu – İslami İlimler ve Hafızlık Medresesi" Fatih'te, Atikali Mah. Çarşamba Sok. No:12'de bulunuyor. Sitesine göre 2003'te kuruldu ve hizmetlerini **"Kuran Adına Herşey İlim Hizmet Kültür ve Dayanışma Derneği"** yürütüyor. Bu dernek, sitenin KVKK metninde "veri sorumlusu" olarak geçiyor. Sitenin 30 sayfasının hiçbirinde müftülük, Diyanet, icazet ya da açık lise ifadesi yok. Görevde varsayılan "Diyanet/müftülük bağlantılı resmî kurs" niteliği bu yüzden **doğrulanamadı**. Kurumun kendi anlatımı onu dernek tarafından işletilen, hayırsever finansmanlı bir "medrese" olarak gösteriyor.
 
 ### Cited Findings
-**Kimlik ve konum (kurumun kendi beyanı):**
-- Site başlığı "Kumrulu Erkek Kuran Kursu". Sitede "4 yıllık klasik medrese programı" ifadesi geçiyor ve bu program hafızlık sonrasına konumlanıyor. — [kumrulukurankursu.com (ana sayfa)](https://kumrulukurankursu.com/)
-- "Kumrulu Kur'an Kursu, 2003 yılında İstanbul'un Fatih ilçesindeki Kumrulu semtinde kurulmuştur. Yirmi yılı aşkın süredir Osmanlı medrese geleneğini yaşatmak ve gelecek nesillere aktarmak gayesiyle eğitim vermektedir." — [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/)
-- Arama özetine göre sitede adres "Atikali Mah. Çarşamba Sok. No:12 Fatih / İstanbul" olarak geçiyor. — [kumrulukurankursu.com](https://kumrulukurankursu.com/); harita kaydı: [Yandex Haritalar – Kumrulu Kuran Kursu, Fatih, Atikali](https://yandex.com.tr/maps/org/kumrulu_kuran_kursu/42990612549/)
-- Instagram hesabı @kumrulukurankursu. Biyografisinde "Kuranı Kerim ve Şer'i ilimler Medresesi" yazıyor. Arama özetine göre yaklaşık 650 takipçi ve 97 gönderi var. Bu sayılar anlık ve değişken. — [Instagram @kumrulukurankursu](https://www.instagram.com/kumrulukurankursu/)
-- Sitede güncel haber girdileri var. Örnek: "Ramazan Ayı Coşkuyla Karşılandı" (21.02.2026). Kurum 2026'da faal görünüyor. — [kumrulukurankursu.com/2026/02/21/...](https://kumrulukurankursu.com/2026/02/21/ramazan-ayi-coskuyla-karsilandi/)
+**Kimlik, konum, hukuki yapı (kurumun kendi beyanı, tam metin):**
+- Site başlığı "Kumrulu Erkek Kuran Kursu – İslami İlimler Ve Hafızlık Medresesi". Adres: Atikali Mah. Çarşamba Sok. No:12 Fatih / İstanbul. Telefon 0534 827 40 02. Ziyaret saatleri "Pazartesi – Cuma: 08:30 – 17:00". — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
+- KVKK Aydınlatma Metni'nde veri sorumlusu: "KURAN ADINA HERŞEY İLİM HİZMET KÜLTÜR VE DAYANIŞMA DERNEĞİ – Kumrulu Kur'an Kursu". — [KVKK Aydınlatma Metni](https://kumrulukurankursu.com/kvkk-aydinlatma-metni/)
+- "Kadromuz" sayfasında "Derneğimiz – Dernek Yönetimi: Kursumuzun hizmetlerini yürüten derneğimizin yönetim kurulu" başlığı var. Altında yalnız unvanlar sıralanmış (Dernek Başkanı, Başkan Yardımcısı, 2. Başkan Yardımcısı, Genel Sekreter, Muhasip, iki yönetim kurulu üyesi), isim verilmemiş. — [Kadromuz](https://kumrulukurankursu.com/kadromuz/)
+- Hakkımızda: "2003 yılında İstanbul'un Fatih ilçesindeki Kumrulu semtinde kurulmuştur. Yirmi yılı aşkın süredir Osmanlı medrese geleneğini yaşatmak ve gelecek nesillere aktarmak gayesiyle eğitim vermektedir." — [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/)
+- Fiziki imkânlar: "bir mescid, yatakhane, yemekhane ve 7 derslik bulunmaktadır. Talebelerimize yatılı eğitim imkânı sunulmaktadır." — [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/)
+- Sitedeki 30 sayfanın metninde "müftü", "Diyanet", "icazet", "açık lise/açıköğretim", "imam hatip" ve "MEB" kelimeleri hiç geçmiyor. Bu tespit indirilen metinlerin taranmasına dayanıyor. — [kumrulukurankursu.com (site geneli)](https://kumrulukurankursu.com/)
 
-**Hukuki statü / bağlılık:**
-- Arama özeti, sitede kursun yasal sahibini (vakıf/dernek) ya da bağlı olduğu müftülüğü belirten bir ifade bulunmadığını aktarıyor. Sitede "vakfiye" ve "kalıcı eser" bağışı isteyen bir sayfa var. — [Faaliyetlerimiz – Kalıcı Eserler](https://kumrulukurankursu.com/faaliyetlerimiz-kalici-eserler/), [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/)
-- Sitedeki "Faaliyetlerimiz" sayfaları bağış kalemleri gibi düzenlenmiş: Eğitim, Zekât-Sadaka, Kurban, Kalıcı Eserler. — [Eğitim](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/), [Zekât-Sadaka](https://kumrulukurankursu.com/faaliyetlerimiz-zekat-sadaka/), [Kurban](https://kumrulukurankursu.com/faaliyetlerimiz-kurban/)
-- Fatih Belediyesi'nin "Eğitim Kurumları – Kuran Kursu" rehberinde "Kumrulu Mescid Cami Kuran Kursu" adlı bir kayıt var. Aynı listede "İsmail Ağa Kuran Kursu" da yer alıyor. Bu kaydın "Kumrulu Erkek Kur'an Kursu" ile aynı kurum olup olmadığı teyit edilemedi. — [Fatih Belediyesi Rehberi](https://www.fatih.bel.tr/tr/main/rehber?Category=3&SubCategory=32)
-- Üçüncü taraf, tarihî: Yaklaşık 2013 tarihli haberlere göre "Kumrulu Mescid" Kur'an kursunun hafızları için Arnavutköy Taşoluk Merkez Camii'nde 408 hafıza icazet töreni yapıldı ve yaklaşık 15 bin kişi katıldı. Habere göre kurs her yıl icazet töreni düzenliyor, yılda ortalama 300 öğrenci icazet alıyor, 6 yaşından 50 yaşına kadar hafız yetişiyor ve öğrenciler tefsir ve Arapça derslerine devam ediyor. — [Yeni Şafak, "408 hafızın icazet mutluluğu"](https://www.yenisafak.com/gundem/408-hafizin-icazet-mutlulugu-578792); [Risale Haber, aynı başlık](https://www.risalehaber.com/408-hafizin-icazet-mutlulugu-195679h.htm)
-- Üçüncü taraf: İsmailağa cemaatinin daha sonraki lideri Hasan Kılıç Efendi'nin biyografisine göre, kendisi Mahmud Efendi'ye yakın olmak için Fatih'teki Kumrulu Mescidi Camii'nde imamlığa başladı. Seçiminde caminin "İsmailağa Camii'ne yakın" olması da etkiliydi. Sonra uzun yıllar İsmailağa Taşmedresesi ve Kur'an Kursu'nda ders verdi. — [ismailaga.org.tr – Hasan Kılıç Efendi'nin hayatı](https://www.ismailaga.org.tr/hasan-kilic-efendi-hocamizin-hayati-ve-sahsiyeti); [HGEV – Hasan Kılıç Efendi'nin hayatı](https://hgev.org.tr/hasan-kilic-efendi-hazretlerinin-hayati/)
+**Bağlam (üçüncü taraf, arama özeti; teyit edilmedi):**
+- Fatih Belediyesi rehberinde ayrı bir "Kumrulu Mescid Cami Kuran Kursu" kaydı var. — [Fatih Belediyesi Rehberi](https://www.fatih.bel.tr/tr/main/rehber?Category=3&SubCategory=32)
+- 2013 civarı tarihli haberlere göre "Kumrulu Mescid" Kur'an kursunun 408 hafızı için Arnavutköy Taşoluk'ta icazet töreni yapıldı. Habere göre yılda ortalama 300 kişi icazet alıyordu. — [Yeni Şafak](https://www.yenisafak.com/gundem/408-hafizin-icazet-mutlulugu-578792); [Risale Haber](https://www.risalehaber.com/408-hafizin-icazet-mutlulugu-195679h.htm)
+- İsmailağa cemaatinin önceki lideri Hasan Kılıç Efendi, Mahmud Efendi'ye yakın olmak için Kumrulu Mescidi'nde imamlık yaptı. — [ismailaga.org.tr](https://www.ismailaga.org.tr/hasan-kilic-efendi-hocamizin-hayati-ve-sahsiyeti); [HGEV](https://hgev.org.tr/hasan-kilic-efendi-hazretlerinin-hayati/)
 
-**Programlar ve yaş grupları (kurumun kendi beyanı):**
-- Eğitim sayfasındaki yaş kademeleri: "Hazırlık Bölümü: 4–6 Yaş", "Okul ile Birlikte Eğitim: 7–12 Yaş", "Hazırlık & Hafızlık: 8–14 Yaş", "İslami İlimler: 14–18 Yaş". — [Faaliyetlerimiz – Eğitim](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/)
-- Ana sayfada yatılılık geçiyor. Arapça/İslami ilimler için bir yerde "5 yıl, Yatılı" ifadesi görünüyor. Bu, "4 yıllık klasik medrese programı" ifadesiyle çelişiyor (bkz. S2). — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
+**Öğretmenler (kurumun kendi beyanı, tam metin):**
+- Kadro: Muhammet Fatih Bozkurt (müdür); Ali İlhan (müdür yardımcısı ve hafızlık eğitmeni); Yusuf Bayraktar, Muhammet Topaloğlu, "Mahmud Hoca" ve Hasan Akşan (hafızlık eğitmenleri); İbrahim Kamar (yüzüne eğitmeni); Sezer Elidaş (sıbyan eğitmeni); Muhammed Salih Kavak (İslami ilimler eğitmeni). — [Kadromuz](https://kumrulukurankursu.com/kadromuz/)
+- Arapça ve İslami İlimler sınıfının kutusunda "1 Sınıf · 3 Hoca · 12 Talebe" yazıyor. Ancak isimle anılan tek hoca Muhammed Salih Kavak. — [Arapça ve İslami İlimler](https://kumrulukurankursu.com/egitim/arapca-islami-ilimler/)
 
-**Öğretmenler (kurumun kendi beyanı):**
-- "Eğitmenlerimiz" sayfasındaki kadro: Muhammet Fatih Bozkurt (müdür); Ali İlhan (müdür yardımcısı ve hafızlık eğitmeni); Yusuf Bayraktar, Muhammet Topaloğlu, "Mahmud Hoca" ve Hasan Akşan (hafızlık eğitmenleri); İbrahim Kamar (yüzüne eğitmeni); Sezer Elidaş (sıbyan eğitmeni); Muhammed Salih Kavak (İslami ilimler eğitmeni). — [Eğitmenlerimiz](https://kumrulukurankursu.com/egitmenlerimiz/)
+**Öğrenci ve mezun sayıları (kurumun kendi beyanı, tam metin):**
+- Ana sayfadaki sayaçlar: "500+ Mezun hafız · 100+ İlim mezunu · 250 Okuyan talebe · 300 Günlük sıcak yemek". — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
+- Sınıf sayfalarındaki sayılar:
+  - Sıbyan: 1 sınıf, 2 hoca, 15 talebe. — [Sıbyan Mektebi](https://kumrulukurankursu.com/egitim/sibyan-mektebi/)
+  - Okulla birlikte: 2 sınıf, 2 hoca, 30 talebe. — [Okulla Birlikte](https://kumrulukurankursu.com/egitim/okulla-birlikte-kuran-i-kerim/)
+  - Hafızlık: 5 sınıf, 5 hoca, 60 talebe. Bu rakam hem "Büyükler" hem "1-2-3" sayfasında aynen tekrarlanıyor. — [Hafızlık – Büyükler](https://kumrulukurankursu.com/egitim/hafizlik-buyukler/), [Hafızlık 1-2-3](https://kumrulukurankursu.com/egitim/hafizlik-1-2-3/)
+  - İslami ilimler: 1 sınıf, 3 hoca, 12 talebe. — [Arapça ve İslami İlimler](https://kumrulukurankursu.com/egitim/arapca-islami-ilimler/)
+- Haber sayfalarındaki sayılar: Ramazan 2026'da "her gün yaklaşık 150 talebemizle" iftar yapılıyor, Berat Kandili programına "yaklaşık 100 talebemiz" katılmış. — [Ramazan Ayı Coşkuyla Karşılandı](https://kumrulukurankursu.com/2026/02/21/ramazan-ayi-coskuyla-karsilandi/), [Berat Kandili](https://kumrulukurankursu.com/2026/02/05/medresemizde-berat-kandili-kutlandi/)
+- Mezunlar hakkında: "imamlık, müezzinlik, Kur'an kursu öğreticiliği, vaizlik ile ilim ve eğitim alanlarında hizmet vermektedir." — [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/)
 
-**Öğrenci ve mezun sayısı:**
-- Kurumun kendi beyanı: "500'ün üzerinde hafız" ve 100'den fazla İslami ilimler mezunu yetiştirmiş. Halen kayıtlı öğrenci sayısı bulunamadı. — [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/)
+**Ücret ve burs (kurumun kendi beyanı, tam metin):**
+- "Medresemiz eğitim faaliyetlerinden ücret talep etmez. Yetim ve öksüz talebelerimiz ile ailelerine kumanya, burs ve benzeri destekler sunar." — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
+- Kayıt sayfası: "Eğitim, barınma ve yemek tamamen ücretsizdir." — [Kayıt Başvurusu](https://kumrulukurankursu.com/kayit-basvurusu/)
+- **Düzeltme.** İlk turda belirsiz kalan "burs" tutarları öğrenciye ödenen harçlık değil, **bağışçının üstlendiği talebe gideri**. Metin şöyle: "aylık tam burs bedeli 2.000₺, yarım burs bedeli ise 1.000₺'dir. Bir hafız adayının eğitim süresi ortalama 28 ay olup toplam tam burs bedeli 56.000₺'dir." Bağışçıya ayrıca "İlk burs ödemesinin ardından, desteklediğiniz hafız adayına ait öğrenci bilgilerini içeren belge" gönderiliyor. Masraf kalemleri: "barınma, yemek, kitap, kırtasiye ve temel ihtiyaçlar". — [Hafız Bursu](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/)
+- Ana sayfada Kuveyt Türk IBAN'ı veriliyor. Bağış kalemleri: Hafız Bursu, Zekât-Sadaka, Kurban/Adak/Akika, Aşevi ("Her gün 300 talebeye sıcak yemek"), Kalıcı Eser/Vakfiye. — [kumrulukurankursu.com](https://kumrulukurankursu.com/), [Aşevi](https://kumrulukurankursu.com/faaliyetlerimiz-asevi/), [Kalıcı Eserler](https://kumrulukurankursu.com/faaliyetlerimiz-kalici-eserler/)
 
-**Ücret ve burs (kurumun kendi beyanı):**
-- "Eğitim tamamen ücretsizdir." Barınma, iaşe ve eğitim giderleri hayırseverlerce karşılanıyor. — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
-- Eğitim sayfasına göre hafızlık ve İslami ilimler öğrencileri "herhangi bir eğitim ücreti ödemeden" okuyor. Aynı sayfada aylık "tam burs 2.000₺" ve "yarım burs 1.000₺" değerleri var. — [Faaliyetlerimiz – Eğitim](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/)
-
-**Üçüncü taraf yorumlar:**
-- Yandex kaydı kursu "8-14 yaş arası öğrencilere yönelik" ve "hem kız hem de erkek öğrencilere hizmet veren" bir kurum olarak tarif ediyor. Kullanıcı değerlendirmeleri karışık. Bu bilgi, kurumun adındaki "Erkek" ibaresiyle ve sitedeki 14-18 yaş İslami ilimler kademesiyle çelişiyor. — [Yandex Haritalar](https://yandex.com.tr/maps/org/kumrulu_kuran_kursu/42990612549/)
+**Düzeltilen üçüncü taraf bilgisi:**
+- Yandex kaydı kursu "8-14 yaş, kız ve erkek" diye tarif ediyordu (arama özeti). Bu bilgi kurumun kendi sitesiyle çelişiyor: site adı "Erkek" ibaresi taşıyor ve kayıt formunda yakınlık seçenekleri yalnız veliler için. Kurumun kendi yaş kademeleri 4–18 arasında (S4). Yandex bilgisi güvenilir değil. — [Yandex](https://yandex.com.tr/maps/org/kumrulu_kuran_kursu/42990612549/); karşılaştırma: [Hafız Bursu – SSS](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/)
 
 ### Inferences
-- Kurumun hukuki statüsü belirsiz. Görev tanımında "Diyanet/müftülük bağlantılı" deniyor, ancak bu araştırmada bunu teyit eden bir kaynak çıkmadı. Kurumun kendi anlatımı Diyanet'e ya da müftülüğe atıf yapmıyor. "Osmanlı medrese geleneği" ve hayırsever finansmanı öne çıkıyor. Bu, onu İmam-ı Buhari Kur'an Kursu'nun açıkça "Bahçelievler Müftülüğü'ne bağlı resmî Kur'an kursu" diye tanıtılmasından ayırıyor (bkz. S5).
-- "Faaliyetlerimiz – Eğitim" sayfası bağış sayfaları arasında. Bu yüzden "tam burs 2.000₺ / yarım burs 1.000₺" büyük olasılıkla öğrenciye ödenen harçlık değil, bir talebenin aylık giderini üstlenmek isteyen bağışçıya önerilen tutardır. Bu bir yorum; sayfanın kendisinden teyit edilmeli.
-- Adres (Çarşamba Sokak, Atikali), "Kumrulu Mescidi" adı ve Hasan Kılıç Efendi'nin bu mescitte imamlık yapmış olması kursun İsmailağa (Mahmud Efendi) çevresine yakın bir muhitte bulunduğunu gösteriyor. Ancak 2003'te kurulan "Kumrulu Erkek Kur'an Kursu" ile 2013 haberindeki büyük ölçekli "Kumrulu Mescid" kursunun aynı kurum olduğu ya da ikisinin bir cemaate bağlı olduğu teyit edilmedi. Bu ilişki kurulurken dikkatli olunmalı.
-- Eğitmen listesinde yalnızca bir "İslami ilimler eğitmeni" var, buna karşılık en az 6 hafızlık eğitmeni sayılmış. Bu dağılım kurumun ağırlığının hafızlıkta olduğunu, İslami ilimler kademesinin ise küçük bir grup ve tek müderrisle (en azından listede görünen kadarıyla) yürüdüğünü düşündürüyor.
+- Kurum hukuken bir **dernek** çatısı altında işliyor. Sitede resmî Kur'an kursu statüsüne, müftülük bağlılığına ya da Diyanet belgesine hiç atıf yok. Bu, kendini "Bahçelievler Müftülüğü'ne bağlı resmî Kur'an kursu" diye açıkça tanıtan İmam-ı Buhari'den belirgin biçimde ayrılıyor (S5). Derneğin Diyanet izniyle "Kur'an kursu" açıp açmadığı ayrıca teyit edilmeli: Diyanet'in kurs listeleri, Fatih İlçe Müftülüğü ya da dernekler kaydı kontrol edilebilir.
+- Sayılar tutarsız. Sınıf sayfalarındaki toplam yaklaşık 117 talebe ediyor (iki hafızlık sayfası ayrı sınıflarsa yaklaşık 177). Bu, ana sayfadaki "250 okuyan talebe" ile örtüşmüyor. Hafızlık sayfaları aynı şablonu kullandığı için en güvenilir sayı İslami ilimler sınıfına ait olan "12 talebe, tamamı hafız" görünüyor. Bu sınıfın isimle anılan tek müderrisi var.
+- Kurum ağırlıklı olarak bir **hafızlık kurumu**. Hafızlık kademesinde 5 sınıf ve 60 talebe var, İslami ilimler kademesi ise tek sınıf ve 12 talebeden ibaret.
 
 ### Gaps
-- Bağlı olduğu müftülük (Fatih İlçe Müftülüğü?) ve Diyanet izin/kayıt durumu, sahibi olan vakıf/dernek: kaynak bulunamadı. Kurumun sitesine erişilemedi, kamuya açık kurs listelerinde de teyit edilemedi.
-- Halen kayıtlı öğrenci sayısı, yatılı kapasite ve bina bilgisi bulunamadı.
-- Yandex'teki "kız ve erkek" ifadesiyle site başlığındaki "Erkek" ifadesi arasındaki çelişki çözülemedi.
+- Derneğin kuruluş tarihi, kütüğü ve yöneticileri: sitede isim yok, arama sonuç vermedi.
+- Kursun Diyanet/müftülük nezdindeki resmî kaydı (izinli Kur'an kursu mu, değil mi): bu araştırmada doğrulanamadı.
+- 2013 haberindeki "Kumrulu Mescid" kursuyla aynı kurum olup olmadığı belirsiz.
 
 ## S2. Kumrulu'nun "hafızlık sonrası 4 yıllık klasik medrese programı" yıl yıl ne içeriyor (kitap adlarıyla)?
 
 ### Takeaway
-Kurumun kamuya açık sayfalarından (arama özetleri üzerinden) yalnızca **ders/ilim adları** çıkarılabildi: sarf, nahiv, akaid, fıkıh, hadis, tefsir, belagat ve Arapça. **Yıl yıl okutulan kitap listesi bulunamadı.** Mantık ve usûl-i fıkıh ders listesinde açıkça geçmiyor. Süre konusunda da sitede "4 yıl" ile "5 yıl" ifadeleri çelişiyor.
+Kumrulu sitesi programın **ders alanlarını** veriyor, **kitap adlarını ve yıl yıl dağılımı vermiyor.** Program sayfası süreyi "toplam 5 yıl" olarak tanımlıyor: önce hafızlık tekrarı, ardından ilim tahsili. Ana sayfadaki "4 yıllık" ifadesi muhtemelen tekrar döneminden sonraki ilim kısmını anlatıyor. Ders listesinde sarf, nahiv, usul dersleri, fıkıh, akaid, tefsir ve Arapça güzel yazı var. Ana sayfa kartında anılan **hadis ve belagat ders listesinde yer almıyor**, mantık da hiçbir yerde geçmiyor.
 
 ### Cited Findings
-- Kurumun kendi beyanı: Hafızlık sonrası 4 yıllık klasik medrese programında "sarf, nahiv, akaid, fıkıh, hadis, tefsir, belagat" okutuluyor. — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
-- Kurumun kendi beyanı: Hafızlığını tamamlayan öğrencilere Arapça, tefsir, hadis, fıkıh ve akaid "klasik metinler ve geleneksel ders usulleriyle" öğretiliyor. — [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/), [kumrulukurankursu.com](https://kumrulukurankursu.com/)
-- Süre çelişkisi: Ana sayfa programı "4 yıllık" diye anıyor. Aynı sayfada Arapça/İslami ilimler için "5 yıl, Yatılı" ifadesi de görünüyor. — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
-- Arama motoru, sitede ve diğer sonuçlarda bu kursun kullandığı **belirli kitap adlarının geçmediğini** açıkça belirtti. — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
-- Bağlam (Kumrulu'ya ait değil, aynı muhitin geleneği): Mahmud Efendi'nin talebelere önerdiği temel metinler Emsile, Binâ ve Avâmil gibi kitaplardı. "Daha sonra bu kitaplara Kâfiye, Molla Câmî, Nûru'l-îzah, Mülteka, Telhis, Şerhu'l-Emalî, Şerhu'l-akaid gibi daha yüksek kitapları eklemiştir." — [HGEV – Mahmud Efendi Hazretlerinin Hayatı](https://hgev.org.tr/mahmud-efendi-hazretlerinin-hayati/)
-- Bağlam (başka bir kurum, Darul Erkam Hafızlık İhtisas Halkası): Burada nahiv için en-Nahvü'l-Vâzıh (küçük), Avâmil, en-Nahvü'l-Vâzıh (büyük) ve İzhâr, belagat için Telhîs / el-Belâğatü'l-Vâdıha okutuluyor. Bu liste hafızlık sonrası programların tipik kitap dizisine bir örnek olabilir, ancak Kumrulu'nun listesi değildir. — [Seyyid Burhaneddin – Darul Erkam Hafızlık İhtisas Halkası](https://www.seyyidburhaneddin.org/haber/2131/darul-erkam-hafizlik-ihtisas-halkasi)
+- Ana sayfa kartı: "Hafızlık sonrası 4 yıllık klasik medrese programı: sarf, nahiv, akaid, fıkıh, hadis, tefsir, belagat." Kartın etiketleri: "5 yıl · Yatılı". (Kurumun kendi beyanı, tam metin.) — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
+- Program sayfası (kurumun kendi beyanı, tam metin):
+  - "Arapça ve İslami İlimler sınıfımızda, tamamı hafız olan 12 talebemiz ile eğitimlerimiz klasik Osmanlı usulü medrese geleneği çerçevesinde devam etmektedir."
+  - "Sınıfımızda öncelikle hafızlık tekrarı ile Kur'an-ı Kerim muhafazası güçlendirilir; ardından ilim tahsiline geçilir. Program, klasik medrese tertibi esas alınarak planlanmış olup toplam 5 yıllık bir eğitim sürecini kapsar."
+  - — [Arapça ve İslami İlimler](https://kumrulukurankursu.com/egitim/arapca-islami-ilimler/)
+- "Müfredatımız" bölümü (tam metin), alan alan:
+  - Sarf ve Nahiv: "Arapça dil yapısının temelleri"
+  - Usul Dersleri: "İlmi kavrayış ve metodoloji"
+  - Fıkıh: "İbadet ve muamelat hükümleri"
+  - Akaid: "Sahih inanç esasları"
+  - Tefsir: "Kur'an-ı Kerim'in mana derinliği"
+  - Arapça Güzel Yazı: "İlmi estetik ve yazı disiplini"
+  - "Ders bilgileri" listesi: Hafızlık Tekrarı, Sarf, Nahiv, Usul Dersleri, Fıkıh, Akaid, Tefsir, Arapça Güzel Yazı.
+  - — [Arapça ve İslami İlimler](https://kumrulukurankursu.com/egitim/arapca-islami-ilimler/)
+- Hedef: "kaynak eserleri anlayabilecek, ilmî metinleri okuyup tahlil edebilecek seviyeye ulaştırmayı hedefler". Amaç "hafızlar ve kurralar yetiştirmek". (Tam metin.) — [Arapça ve İslami İlimler](https://kumrulukurankursu.com/egitim/arapca-islami-ilimler/)
+- Hakkımızda'daki eğitim modeli: "Hafızlığını tamamlayan talebelerimiz için Arapça, tefsir, hadis, fıkıh ve akaid gibi ilimler klasik metinler ve geleneksel ders usulleriyle okutulur." (Tam metin.) — [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/)
+- Sitede hiçbir kitap adı geçmiyor; Emsile, Binâ, Avâmil, İzhâr, Kâfiye, Mülteka gibi adlar aranmış ve bulunamamıştır. Bu tespit indirilen 30 sayfanın taranmasına dayanıyor. — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
+- Bağlam: Aynı muhitin (Mahmud Efendi/İsmailağa) klasik kitap tertibi İmam-ı Buhari sitesinde tam metin olarak yer alıyor (Kumrulu'ya ait değildir):
+  - Başlangıç: "Emsile, Bina, Avâmil okuyun yeter".
+  - Ardından İzhâr ve İzzî eklenmiş ("İzhar okuyan hocadır").
+  - Daha sonra "Kâfiye, Molla Câmî, Nûru'l-îzah, Mülteka, Telhis, Şerhu'l-Emalî, Şerhu'l-akaid" eklenmiş.
+  - En üst seviye: "Mülteka ezberlenmeli", "Hidâye okunmalı", "Mülteka'nın şerhi Mecmeu'l-Enhur'u anlayarak okuyup bitirmeyene hoca demem".
+  - — [imamibuharikurankursu.com (Mahmud Efendi biyografisi)](https://www.imamibuharikurankursu.com/)
 
 ### Inferences
-- "4 yıl" ile "5 yıl" ifadeleri, bir hazırlık (Arapça/temel) yılı artı 4 yıllık medrese programı şeklinde bir yapıyı düşündürebilir. Bu teyit edilmemiş bir yorumdur.
-- Kurum kendini "Osmanlı medrese geleneği" ve Fatih Çarşamba muhitiyle tanımlıyor. Bu yüzden klasik İstanbul/İsmailağa çizgisindeki kitap dizisini (Emsile–Binâ–Maksûd–İzzî / Avâmil–İzhâr–Kâfiye–Molla Câmî / Nûru'l-îzâh–Mülteka / Telhîs / Şerhu'l-Akâid vb.) izliyor olması muhtemel. Ancak bu yalnızca bağlamsal bir tahmindir. Rapor yazarı bunu Kumrulu'nun müfredatı olarak **sunmamalıdır**.
+- "4 yıl" ile "5 yıl" arasındaki fark büyük olasılıkla şu yapıdan kaynaklanıyor: yaklaşık 1 yıl hafızlık tekrarı ve hazırlık, ardından 4 yıl ilim. Sayfa bunu "öncelikle hafızlık tekrarı… ardından ilim tahsiline geçilir" diye ima ediyor ama yıl sayısını açıkça bölmüyor.
+- Kumrulu'nun Çarşamba/İsmailağa muhitinde yer alması ve "Osmanlı usulü medrese" vurgusu, Emsile–Binâ–Avâmil–İzhâr–Kâfiye/Molla Câmî–Nûru'l-Îzâh/Mülteka–Telhîs tertibini izliyor olabileceğini düşündürüyor. Ancak bu yalnızca bağlamsal bir tahmin ve **Kumrulu'nun müfredatı olarak sunulmamalı**.
 
 ### Gaps
-- Yıl yıl kitap dizisi (sarf, nahiv, mantık, belagat, fıkıh, usul, akaid, tefsir, hadis): Kurumun sitesine (programı incele / İslami ilimler sayfaları) erişilemediği ve arama özetlerinde geçmediği için bulunamadı. Instagram ve YouTube gönderilerinde ders kitabı görselleri olabilir, ancak bunlara erişilemedi.
-- Mantık, usûl-i fıkıh, kelâm/akaid üst metinleri ve hadis metinlerinin (ör. Riyâzü's-Sâlihîn, Mişkât) programda yer alıp almadığı bilinmiyor.
+- Yıl yıl kitap listesi: Kurumun kamuya açık hiçbir sayfasında yok. YouTube ("Arapça İslami İlimler Sınıfımız" videosu) ve Instagram içeriklerine erişilmedi. Bilgi ancak kurumla doğrudan iletişimle (0534 827 40 02) alınabilir.
+- Hadis, belagat ve mantığın programda fiilen okutulup okutulmadığı belirsiz. Ana sayfa kartı ile ders listesi çelişiyor.
 
 ## S3. Tipik bir gün ve hafta nasıl işliyor? Öğretim usulü nedir?
 
 ### Takeaway
-Kurum hafızlık için "Osmanlı usulü, bireysel takipli" ezber ile günlük, haftalık ve aylık tekrar sistemi tarif ediyor. Hafızlık sayfasında Pazartesi–Cuma 08:00–17:30 ders saatleri listelenmiş. Okula devam eden çocuklar için sabah ya da öğleden sonra ders veriliyor. Yatılılık var. İslami ilimler kademesinin günlük akışı (mütalaa, takrir, ders halkası, imtihan) hakkında ayrıntı bulunamadı.
+Ders saatleri programa göre değişiyor. Haftada beş gün (Pazartesi–Cuma) ders var: hafızlıkta 08:00–17:30, İslami ilimlerde 08:30–15:00. İslami ilimler yatılı, hafızlık yatılı veya gündüzlü yapılabiliyor. Hafızlıkta öne çıkanlar şunlar: bireysel takip, birebir hoca, günlük/haftalık/aylık tekrar ve ortalama 28 ay süre. İslami ilimler kademesinde gün içi ders sırası, mütalaa, takrir ve imtihan usulü tarif edilmiyor.
 
 ### Cited Findings
-- Kurumun kendi beyanı: "Okula devam eden talebeler için sabah ya da öğleden sonra Kur'an-ı Kerim, ezber, ilmihal ve siyer dersleri." — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
-- Kurumun kendi beyanı: "Osmanlı usulü, bireysel takipli hafızlık: günlük, haftalık ve aylık tekrar sistemiyle sağlam ezber." Arama özetine göre büyükler için hafızlık süresi yaklaşık 2–4 yıl olarak veriliyor. — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
-- Kurumun kendi beyanı (hafızlık sayfası): "Ezber süreci klasik usule uygun şekilde yürütülmekte; yeni ezberlerin yanı sıra tekrar ve muhafaza çalışmalarına özel önem verilmektedir." Ders saatleri Pazartesi–Cuma 08:00–17:30. — [Hafızlık (Kur'an-ı Kerim Ezberi)](https://kumrulukurankursu.com/hafizlik-kuran-i-kerim-ezberi-2/)
-- Kurumun kendi beyanı: Arapça/İslami ilimler programı yatılı. — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
-- İslami ilimler dersleri "klasik metinler ve geleneksel ders usulleriyle" işleniyor. Arama özeti, sitede "ders halkası" adıyla ayrı bir usul tarifi bulunmadığını, Ramazan'da "sohbet ve dersler" düzenlendiğini aktarıyor. — [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/), [Ramazan Ayı Coşkuyla Karşılandı](https://kumrulukurankursu.com/2026/02/21/ramazan-ayi-coskuyla-karsilandi/)
+**Ders saatleri (kurumun kendi beyanı, tam metin):**
+- Arapça ve İslami İlimler: Pazartesi–Cuma 08:30–15:00. "Eğitim düzeni: Yatılı". Ücret: "Ücretsiz". — [Arapça ve İslami İlimler](https://kumrulukurankursu.com/egitim/arapca-islami-ilimler/)
+- Hafızlık (Büyükler / 1-2-3): Pazartesi–Cuma 08:00–17:30. — [Hafızlık – Büyükler](https://kumrulukurankursu.com/egitim/hafizlik-buyukler/), [Hafızlık 1-2-3](https://kumrulukurankursu.com/egitim/hafizlik-1-2-3/)
+- Okulla Birlikte: Pazartesi–Cuma 08:30–12:00 · 14:00–17:00. "Sabah okula gidenler öğleden sonra medresemize gelerek eğitimlerine devam eder; öğleden sonra okula gidenler ise sabah saatlerinde Kur'an eğitimi alır." Kontenjan 30. — [Okulla Birlikte Kur'an-ı Kerim](https://kumrulukurankursu.com/egitim/okulla-birlikte-kuran-i-kerim/)
+- Sıbyan Mektebi: Pazartesi–Cuma 09:00–15:30. İçerik: elifba, namaz sureleri, dualar, 40 hadis, oyunla değerler eğitimi. — [Sıbyan Mektebi](https://kumrulukurankursu.com/egitim/sibyan-mektebi/)
+
+**Hafızlık usulü (kurumun kendi beyanı, tam metin):**
+- "Her talebe için aynı hız ve yöntem uygulanmaz; yaş, ezber kabiliyeti, algı seviyesi ve psikolojik durum dikkate alınarak bireysel takip esaslı bir program oluşturulur. Süre… yaklaşık 2 ila 4 yıl." — [Hafızlık – Büyükler](https://kumrulukurankursu.com/egitim/hafizlik-buyukler/)
+- Usulün maddeleri: "Günlük, haftalık ve aylık tekrarlar; Birebir hoca takibi; Yatılı ve gündüzlü seçenekler; Okula devam edenler için yarım gün hafızlık." — [Hafızlık – Büyükler](https://kumrulukurankursu.com/egitim/hafizlik-buyukler/)
+- Hafızlık dersleri: Kur'an-ı Kerim, Ezber, Talim, Tecvid, Uygulamalı Namaz ve Abdest, Siyer, Türkçe Yazı. Bunların yanında kültürel geziler, cami ziyaretleri ve spor yapılıyor. — [Hafızlık 1-2-3](https://kumrulukurankursu.com/egitim/hafizlik-1-2-3/)
+- Ortalama hafızlık süresi: "ortalama 28 ay". — [Hafız Bursu](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/)
+
+**Medrese hayatı (kurumun kendi beyanı, tam metin):**
+- "Eğitimimiz yalnızca ders saatleriyle sınırlı değildir: günlük ibadet düzeni, adab-ı muaşeret, kardeşlik bilinci, sorumluluk ve istişare kültürü sürecin parçasıdır. 'Önce ahlak, sonra ilim' prensibini titizlikle uygularız." — [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/)
+- Ramazan'da dersler kesilmiyor. İftar öncesi hatim ve dua yapılıyor, ardından akşam ve teravih namazları kılınıyor. Ayrıca "sohbet ve dersler" düzenleniyor ve öğrencilere harçlık veriliyor. — [Ramazan Ayı Coşkuyla Karşılandı](https://kumrulukurankursu.com/2026/02/21/ramazan-ayi-coskuyla-karsilandi/)
+- Kandillerde tilavet, hatm-i şerif, sohbet ve "hadis dersleri" yapılıyor. — [Berat Kandili](https://kumrulukurankursu.com/2026/02/05/medresemizde-berat-kandili-kutlandi/)
+- Sosyal etkinlikler: "Hazırlık ve hafızlık öğrencilerimiz için yüzme, halı saha, yaz pikniği ve tema park gezileri". İslami ilimler talebeleriyle de tema park gezisi yapılmış. — [Hafız Bursu – SSS](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/), [Tema Park Gezisi](https://kumrulukurankursu.com/2026/02/05/islami-ilimler-talebelerimiz-ile-birlikte-tema-park-gezisi/)
 
 ### Inferences
-- 08:00–17:30 aralığı hafızlık bölümüne ait görünüyor. Yatılı İslami ilimler talebelerinin akşam mütalaası ve sabah namazı sonrası tekrar gibi etkinlikleri belgelenmemiş. "Geleneksel ders usulü" ifadesi klasik medresedeki hoca karşısında metin okuma, takrir ve ezberi çağrıştırıyor, ancak kurum bunu ayrıntılandırmıyor.
+- İslami ilimler kademesinde 08:30–15:00 arası derslik saati var. Kurum yatılı olduğuna göre akşam mütalaası ve sabah tekrarı gibi klasik medrese etkinliklerinin bu saatlerin dışında yapılması beklenir, ancak site bunu belgelemiyor. "Geleneksel ders usulü" ifadesi hoca karşısında metin okuma ve takriri çağrıştırıyor, fakat bu bir yorum.
 
 ### Gaps
-- İslami ilimler kademesinin günlük ders sayısı, mütalaa/tekrar saatleri, hafta sonu programı, imtihan usulü (sözlü/yazılı, kitap bitirme imtihanı) ve sınıf/halka büyüklüğü bulunamadı.
+- İslami ilimler kademesinde günlük ders sayısı, mütalaa ve tekrar saatleri, hafta sonu düzeni, imtihan usulü ve kitap bitirme ya da icazet merasimi: sitede yok.
 
-## S4. Kabul şartları, icazet uygulaması ve Diyanet'in resmî "Kur'an'ı Anlama" ve "İslami İlimler Temel Öğretim Programları" ile ilişki
+## S4. Kabul şartları, icazet uygulaması ve Diyanet'in resmî programlarıyla ilişki
 
 ### Takeaway
-Kumrulu'nun sitesinden çıkan tek kabul ölçütü yaş kademeleri: İslami ilimler 14–18 yaş, ön koşul hafızlığın tamamlanmış olması. Açık lise ya da örgün okul durumu, mülakat/sınav, icazetname veya diploma uygulaması ve Diyanet programlarına atıf hakkında hiçbir bilgi bulunamadı. Kurumun dili, Diyanet'in resmî programını uygulayan değil, ayrı bir "klasik metin" dizisi yürüten bir yapıya işaret ediyor. Bu bir yorumdur.
+Kumrulu'da kabul dört adımda yürüyor: online başvuru, ön görüşme, seviye tespiti, kesin kayıt. Hafızlığa başlarken ayrıca bir "Hafızlığa Başlama Sınavı" yapılıyor. İslami ilimler kademesi 14–18 yaş ve hafızlığını bitirmiş öğrenciler için. Sitede icazet, diploma, açık lise ya da Diyanet programlarına (Kur'an'ı Anlama TÖP / İslami İlimler TÖP) **hiç atıf yok**. Kumrulu'nun kamuya açık yüzü, Diyanet programından bağımsız ve kendi "klasik medrese tertibi"ni izleyen bir yapı gösteriyor.
 
 ### Cited Findings
-**Kumrulu:**
-- Kurumun kendi beyanı: İslami ilimler kademesi "14–18 Yaş" ve hafızlığı tamamlayanlara yönelik. Hafızlık hazırlığı ise 8–14 yaş için. — [Faaliyetlerimiz – Eğitim](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/), [Hakkımızda](https://kumrulukurankursu.com/hakkimizda/)
-- Kurumun kendi beyanı: "Okul ile Birlikte Eğitim: 7–12 Yaş" kademesi var, yani ilkokul çağı öğrenciler okula devam ederken Kur'an dersi alıyor. — [Faaliyetlerimiz – Eğitim](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/)
-- Üçüncü taraf, tarihî (2013): "Kumrulu Mescid" kursu her yıl hafızlık icazet töreni yapıyordu (408 hafız, Arnavutköy Taşoluk). — [Yeni Şafak](https://www.yenisafak.com/gundem/408-hafizin-icazet-mutlulugu-578792)
-- Arama sonuçları, Kumrulu'yu Fatih Müftülüğü'nün icazet törenleriyle ilişkilendiren bir kayıt bulmadı. Fatih Müftülüğü'nün haberleştirdiği törenler başka kurslara ait: Tercüman Yunus Erkek Kur'an Kursu, 81 hafız, Fatih Camii; Hırka-i Şerif Erkek Yatılı Kur'an Kursu, 25 hafız. — [AA – Fatih Camisi'nde 81 hafız](https://www.aa.com.tr/tr/gundem/fatih-camisinde-81-hafiz-icin-icazet-toreni-yapildi/3556801); [İstanbul Müftülüğü – Fatih'te 25 hafız](https://istanbul.diyanet.gov.tr/sayfalar/contentdetail.aspx?MenuCategory=Kurumsal&ContentId=1301)
+**Kumrulu (kurumun kendi beyanı, tam metin):**
+- Yaş kademeleri: "Hazırlık bölümü 4–6 yaş, okul ile birlikte eğitim 7–12 yaş, hazırlık ve hafızlık 8–14 yaş, İslami ilimler 14–18 yaş." — [Hafız Bursu – SSS](https://kumrulukurankursu.com/faaliyetlerimiz-egitim/)
+- İslami ilimler sınıfının yaş grubu "Hafızlık sonrası" ve sınıfın "tamamı hafız". — [Arapça ve İslami İlimler](https://kumrulukurankursu.com/egitim/arapca-islami-ilimler/)
+- Kayıt süreci adım adım:
+  1. "Online başvuru"
+  2. "Ön görüşme: Hocalarımız sizi arayarak ziyaret günü belirler."
+  3. "Seviye tespiti: Talebenin okuması dinlenir, uygun sınıf belirlenir."
+  4. "Kesin kayıt."
+  - Formda okul/sınıf, tercih edilen düzen (yatılı / gündüzlü / okulla birlikte) ve Kur'an okuma seviyesi soruluyor.
+  - — [Kayıt Başvurusu](https://kumrulukurankursu.com/kayit-basvurusu/)
+- Hafızlığa Başlama Sınavı (5 Şubat 2026): 12 öğrenci "Kur'an-ı Kerim'i yüzünden okuma düzeyi, ezber kabiliyeti, mahreç ve tecvid bilgisi ile birlikte disiplin ve süreklilik potansiyelleri" açısından değerlendirildi. — [Hafızlığa Başlama Sınavı](https://kumrulukurankursu.com/2026/02/05/hafizliga-baslama-sinavi-gerceklestirildi/)
+- Sitede icazet, diploma, sertifika, açık lise ya da Diyanet programı ifadesi yok (30 sayfa tarandı). — [kumrulukurankursu.com](https://kumrulukurankursu.com/)
 
-**Diyanet resmî çerçevesi (karşılaştırma için, kısa):**
-- Diyanet'in "Kur'an Kursları İslami İlimler Temel Öğretim Programı" (2021) müftülükler üzerinden yayımlanmış bir resmî müfredat. — [Güngören Müftülüğü – İslami İlimler TÖP 2021 (PDF)](https://webdosyasp.diyanet.gov.tr/muftuluk/UserFiles/istanbul/Ilceler/gungoren/UserFiles/Files/Kur%20an%20Kurslar%C4%B1%20%C4%B0slami%20%C4%B0limler%20Temel%20%C3%96%C4%9Fretim%20Program%C4%B1%202021_072783bd-926b-4e71-9073-570aede8174d.pdf)
-- Konya'da yapılan bir akademik çalışmaya göre Diyanet, hafızların ve lise ve üstü öğrencilerin Kur'an'ı anlama ve temel İslami ilimler bilgisini derinleştirmek için "Kur'an'ı Anlama Temel Öğretim Programı" ile "İslami İlimler Temel Öğretim Programı"nı geliştirdi. — [DergiPark makale (PDF)](https://dergipark.org.tr/tr/download/article-file/5569768)
-- Arama özetine göre İslami İlimler TÖP'e Kur'an'ı Anlama TÖP'ü tamamlayıp başarı belgesi alanlar kaydediliyor ve program il/ilçe müftülüklerince yürütülüyor. Özetin hangi uygulama esasları belgesinden alındığı kesin değil. — [2024-2025 Hafızlık Eğitimi Kursları Uygulama Esasları](https://hukukmusavirligi.diyanet.gov.tr/Documents/2024-2025%20E%C4%9Fitim-%C3%96%C4%9Fretim%20Y%C4%B1l%C4%B1%20Haf%C4%B1zl%C4%B1k%20E%C4%9Fitimi%20Kurslar%C4%B1%20Uygulama%20Esaslar%C4%B1.pdf)
-- Müftülükler bu iki program için ayrıca kayıt duyurusu yapıyor. Örnek: "Kur'an Kursları İslami İlimler ve Kur'anı Anlama Temel Öğretim Programı Kayıt Başvuruları". — [Gölcük Müftülüğü](https://kocaeli.diyanet.gov.tr/golcuk/sayfalar/contentdetail.aspx?MenuCategory=Kurumsal&ContentId=797)
-- Arama özetine göre Diyanet uygulama esaslarında şu kurallar var: kayıt yalnız birinci dönem başında yapılır, sınıflar 12–24 kişiliktir, hafız olmayan aday fazlaysa yerel seviye tespit sınavı yapılır, yatılı ya da gündüzlü kayıt mümkündür. Hangi esaslar belgesinden alındığı kesin değil. — [2025-2026 Hafızlık Eğitim Programları Uygulama Esasları](https://hukukmusavirligi.diyanet.gov.tr/Documents/2025-2026%20E%C4%9E%C4%B0T%C4%B0M%20%C3%96%C4%9ERET%C4%B0M%20YILI%20HAFIZLIK%20E%C4%9E%C4%B0T%C4%B0MPROGRAMLARI%20UYGULAMA%20ESASLARI.pdf)
+**Diyanet resmî çerçevesi (karşılaştırma için, kısa; arama özeti):**
+- "Kur'an Kursları İslami İlimler Temel Öğretim Programı" (2021). — [Güngören Müftülüğü (PDF)](https://webdosyasp.diyanet.gov.tr/muftuluk/UserFiles/istanbul/Ilceler/gungoren/UserFiles/Files/Kur%20an%20Kurslar%C4%B1%20%C4%B0slami%20%C4%B0limler%20Temel%20%C3%96%C4%9Fretim%20Program%C4%B1%202021_072783bd-926b-4e71-9073-570aede8174d.pdf)
+- Diyanet, hafızlar ve lise üstü öğrenciler için Kur'an'ı Anlama TÖP ile İslami İlimler TÖP'ü geliştirdi. — [DergiPark (PDF)](https://dergipark.org.tr/tr/download/article-file/5569768)
+- Müftülükler bu programlar için kayıt duyurusu yapıyor. — [Gölcük Müftülüğü](https://kocaeli.diyanet.gov.tr/golcuk/sayfalar/contentdetail.aspx?MenuCategory=Kurumsal&ContentId=797)
+- Arama özetine göre İslami İlimler TÖP'e Kur'an'ı Anlama TÖP'ü bitirip başarı belgesi alanlar kaydediliyor. Hangi uygulama esasları belgesinden alındığı kesin değil. — [2024-2025 Hafızlık Uygulama Esasları](https://hukukmusavirligi.diyanet.gov.tr/Documents/2024-2025%20E%C4%9Fitim-%C3%96%C4%9Fretim%20Y%C4%B1l%C4%B1%20Haf%C4%B1zl%C4%B1k%20E%C4%9Fitimi%20Kurslar%C4%B1%20Uygulama%20Esaslar%C4%B1.pdf)
 
 ### Inferences
-- Kumrulu'nun anlatımında Diyanet'in Kur'an'ı Anlama veya İslami İlimler TÖP'lerine, resmî "başarı belgesi"ne ya da müftülük sınavına hiçbir atıf yok. Bunun yerine "Osmanlı medrese geleneği" ve "klasik metinler" vurgulanıyor. Kurumun ayrı bir klasik kitap dizisi yürüttüğü izlenimi bu yüzden güçlü. Buna karşılık İmam-ı Buhari Kursu resmî programı kendi icazetnamesiyle açıkça birleştiriyor (S5). Bu kesin bir tespit değil, bir çıkarımdır.
-- 14–18 yaş aralığı örgün lise çağına denk geliyor. Bu öğrencilerin açık liseye mi devam ettiği belgelenmemiş. Benzer programlarda açık imam-hatip lisesi bir model (İLAM Lise, S5) ve Akyazı örneğinde "Açıköğretim" imkânı açıkça belirtiliyor.
+- Kumrulu'nun ilişkisi büyük olasılıkla **ayrı bir klasik dizi** şeklinde. Bunu destekleyen işaretler:
+  - Dernek tarafından işletiliyor.
+  - Sitesinde müftülük ve Diyanet programına dair tek bir ifade yok.
+  - Kimliğini "Osmanlı usulü medrese" ve "klasik medrese tertibi" üzerine kuruyor.
+  - Diyanet belgesi vaat etmiyor.
+- Bu, İmam-ı Buhari'nin hibrit modeliyle (resmî kurs + Diyanet belgeleri + kendi icazetnamesi) açık bir karşıtlık oluşturuyor.
+- Mezunların "imam, müezzin, Kur'an kursu öğreticisi, vaiz" olduğu beyan ediliyor. Bu meslekler Diyanet kadrosu gerektiriyor ve örgün eğitim diploması (İHL/ilahiyat) ve DHBT gibi sınavlar ister. Mezunların bu belgeleri başka yollardan (açıköğretim gibi) edindiği tahmin edilebilir, ancak site bunu söylemiyor.
 
 ### Gaps
-- Kumrulu'nun kabul şartları (mülakat, sınav, hafızlık belgesi türü), okul durumu (açık lise zorunluluğu/imkânı), icazet ya da diploma türü, icazetin silsilesi ve Diyanet programıyla resmî ilişkisi: kaynak bulunamadı.
-- Diyanet TÖP'lerinin süre, ders ve belge ayrıntıları bu notta yalnız kısa bağlam olarak yer alıyor. Ayrıntılar için diğer araştırma notlarına bakılmalı.
+- 14–18 yaş İslami ilimler talebelerinin örgün eğitim durumu (açık lise zorunlu mu, destekleniyor mu?) bilinmiyor.
+- Bir icazetname veya "ilim icazeti" verilip verilmediği ve icazet silsilesi bilinmiyor.
+- Hafızlık icazetinin Diyanet hafızlık tespit sınavıyla mı verildiği bilinmiyor.
 
 ## S5. Benzer müftülük bağlantılı veya klasik medrese programları (kısa)
 
 ### Takeaway
-İncelenen benzer örnekler üç model gösteriyor:
-- **Resmî kurs + resmî program + kurum icazetnamesi:** İmam-ı Buhari Kur'an Kursu (Bahçelievler Müftülüğü).
-- **Vakıf programı + açık imam-hatip lisesi:** Hüdayi Vakfı İLAM Lise, 3 yıl.
-- **Müftülüğe bağlı kursta 4 yıllık Arapça ve İslami ilimler bölümü + Diyanet diploması + açıköğretim:** Akyazı Şehit Mehmet Çelik Kur'an Kursu.
-
-Kumrulu bunlardan farklı olarak resmî bağlantısını ve belge türünü kamuya açık sayfalarda belirtmiyor.
+Tam metinle doğrulanan iki örnek iki farklı modeli temsil ediyor:
+- **İmam-ı Buhari Kur'an Kursu (Bahçelievler):** 2025'ten beri Bahçelievler Müftülüğü'ne bağlı resmî Kur'an kursu. **Yıl yıl kitap listesiyle** 5 yıllık bir "Ana Program (Medrese Programı)" ve 3 yıllık bir "Alternatif Program" yayımlıyor. Program sonunda kendi "İslâmî İlimler İcazetnâmesi"ni, Diyanet'in "Kur'ân'ı Anlama Programı" ve "Temel İslâmî İlimler" belgeleriyle birlikte veriyor. Açık öğretimi destekliyor.
+- **İLAM Lise (Hüdayi Vakfı):** Vakıf programı. Hafız erkek öğrencileri imam-hatip açık lisesine kaydettirip Diyanet'in hafızlık tekrar programına dahil ediyor. 3 yıllık bir hazırlık + Arapça + İslami ilimler dizisi uyguluyor.
 
 ### Cited Findings
-**İmam-ı Buhari Kur'an Kursu (Bahçelievler/İstanbul):**
-- Kurumun kendi beyanı: Kurs kendini Bahçelievler Müftülüğü ve Diyanet İşleri Başkanlığı'na bağlı bir "Resmî Kur'an Kursu" olarak tanıtıyor. Program sonunda öğrencilere "İslâmî İlimler İcazetnâmesi" ile birlikte Diyanet'in "Kur'ân'ı Anlama Programı" sertifikası ve "Temel İslâmî İlimler" belgesi veriliyor. — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/)
-- Kurumun kendi beyanı: Dört temel alan var: İslami ilimler (fıkıh, tefsir, hadis, kelâm, usûl), Arapça, Kur'an tekrarı/hıfz muhafazası, şahsiyet ve ahlâk eğitimi. Hafızlığını tamamlamış veya Kur'an'ı iyi okuyan öğrencilere hitap ediyor. Yoğunluk ve süre öğrencinin tercihine göre değişiyor. — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/)
-- Kurumun kendi beyanı: "İlmî sened" Mahmud Efendi, Hacı Dursun Efendi, Süleymaniye medreseleri ve Mustafa Sabri Efendi gibi isimlere dayandırılıyor. Sitede Mustafa Sabri Efendi ve Tahir Büyükkörükçü sayfaları var. — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/), [Mustafa Sabri Efendi sayfası](https://www.imamibuharikurankursu.com/mustafa-sabri-efendi/), [Tahir Büyükkörükçü sayfası](http://www.imamibuharikurankursu.com/tahir-buyukkorukcu/)
-- Kurumun kendi beyanı: "Kur'an'ı Anlama ve İslamî İlimler Eğitimi" için 3. mülakat dönemi başvuruları duyurulmuş. Kabulde mülakat var. — [Mustafa Sabri Efendi sayfası (duyuru)](https://www.imamibuharikurankursu.com/mustafa-sabri-efendi/)
-- Resmî ve üçüncü taraf: Bahçelievler Müftülüğü'ne göre kurs bünyesinde bir "Kur'an'ı Anlama ve İslami İlimler Programı Eğitim Merkezi" açıldı. Açılış 26 Aralık 2025'te yapıldı. İlçe müftüsü Mustafa Kayış'a göre merkezde tefsir, hadis, akaid ve diğer temel İslami ilimler sistemli şekilde okutulacak. — [Bahçelievler Müftülüğü](https://istanbul.diyanet.gov.tr/bahcelievler/sayfalar/contentdetail.aspx?MenuCategory=Kurumsal&ContentId=1488); [Diyanet Haber – Bahçelievler'de İmam Buhari Kur'an Kursu dualarla açıldı](https://www.diyanethaber.com.tr/bahcelievlerde-imam-buhari-kuran-kursu-dualarla-acildi)
+**A) İmam-ı Buhari Kur'an Kursu, Bahçelievler/İstanbul**
 
-**İLAM Lise (Aziz Mahmud Hüdayi Vakfı, İstanbul):**
-- Vakfın kendi beyanı: İLAM Lise Programı "hafızlığını bitirmiş lise öğrencilerine yönelik İslami ilimler programı". Amacı "âlim olma yolunda ihtiyaç duydukları Arapça ve diğer âlet ilimlerini öğretmek". — [Hüdayi Vakfı – Akademiler](https://www.hudayivakfi.org/akademiler)
-- Süre ve yapı: Program 3 yıllık. "1. yıl yoğun Kur'an-ı Kerim eğitimi ve Temel İslami ilimlerin yanında yoğun Akademik ders müfredatı", "2. ve 3. yıllarda yoğun Arapça ve İslami İlimler müfredatı". Haftalık 45 saatlik program uygulanıyor ve her cumartesi imam-hatip lisesinin yüz yüze derslerinden önce akademik sınavlar yapılıyor. 3. yıl 32 hafta sürüyor, haftalık ders saati 35. — [İslam ve İhsan – İLAM Lise Hafızlık Sonrası İslami İlimler Programı](https://www.islamveihsan.com/ilam-lise-hafizlik-sonrasi-islami-ilimler-programi.html)
-- Kabul şartları: "Erkek olmak. Hafızlık belgesini almış olmak. İmam-hatip açık liseye yeni kayıt yaptırmaya hakkı olmak. Ön kabul programına katılıp mülakattan geçmiş olmak." İstenen belgeler kimlik fotokopisi, öğrenci belgesi, sağlık raporu, hafızlık belgesi fotokopisi ve referans mektubu. İslamveihsan sayfası yaklaşık 2025 tarihli. — [İslam ve İhsan](https://www.islamveihsan.com/ilam-lise-hafizlik-sonrasi-islami-ilimler-programi.html)
-- Resmî İLAM sitesinde iki ayrı yol var: "Hafızlığını bitirmiş öğrencilere yönelik program" (hazırlık + 3 yıl, haftalık 35 saat, 32 hafta) ve "hafızlık şartı aranmaksızın lise öğrencilerine yönelik program". İkinci yolda "Başvuru için hafızlık şartı aranmamaktadır." — [ilam.org.tr – Hafızlığını bitirmiş öğrencilere yönelik program](https://ilam.org.tr/ilam-lise-hafizligini-bitirmis-ogrencilere-yonelik-program.html); [ilam.org.tr – Lise öğrencilerine yönelik İslami ilimler programı](https://ilam.org.tr/ilam-lise-lise-ogrencilerine-yonelik-islami-ilimler-programi.html); [ilam.org.tr – İlam Lise](https://ilam.org.tr/ilam-lise.html)
+*Statü ve kimlik (tam metin):*
+- Kurumun kendi beyanı: "Bahçelievler Müftülüğü'ne bağlı resmî Kur'an kursu". Kurs "Bahçelievler ilçesi Camlıkahve semtinde, İmâm Buhârî Camii yanında; cami derneği ve cemaatinin katkılarıyla inşa edilmiş, 2025 yılında Bahçelievler Müftülüğüne bağlı olarak Diyanet İşleri Başkanlığı bünyesinde resmî Kur'an kursu olarak hizmete başlamıştır." Adres: Soğanlı Mah. Ahmet Haşim Cd. No:1. — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/)
+- Resmî kaynak: "Bahçelievler İlçe Müftülüğüne bağlı İmam Buhari Kur'an Kursu bünyesinde oluşturulan 'Kur'an'ı Anlama ve İslami İlimler Programı Eğitim Merkezi', 26.12.2025 tarihinde düzenlenen törenle hizmete açıldı."
+  - Törene Vali Yardımcısı, Kaymakam, Belediye Başkanı ve İlçe Müftüsü Mustafa Kayış katıldı.
+  - Kayış'a göre merkezde "tefsir, hadis, akaid ve temel İslami ilimlerin sistemli bir şekilde okutulacağı" belirtildi.
+  - — [Bahçelievler Müftülüğü](https://istanbul.diyanet.gov.tr/bahcelievler/sayfalar/contentdetail.aspx?MenuCategory=Kurumsal&ContentId=1488); [Diyanet Haber](https://www.diyanethaber.com.tr/bahcelievlerde-imam-buhari-kuran-kursu-dualarla-acildi)
+- Tanıtım kataloğunun kapağında Bahçelievler Müftülüğü ile birlikte bir "EMAN VAKFI" logosu var. Katalog kurumu "Kur'ân'ı Anlama ve İslâmî İlimler – Eğitim ve Maneviyat" kurumu olarak tanıtıyor. — [Tanıtım kataloğu (PDF)](https://www.imamibuharikurankursu.com/wp-content/uploads/2025/04/g.pdf)
 
-**Akyazı (Sakarya) – Şehit Mehmet Çelik Kur'an Kursu:**
-- Üçüncü taraf (yerel/ulusal haber, yaklaşık 2026 yazı): Kurs müftülüğe bağlı ve Diyanet'ten Kur'an kursu diploması veriyor. 4 yıllık "Arapça ve İslami İlimler" bölümünde Sarf-Nahiv, Akaid, Fıkıh, Tefsir, Hadis ve Kelam dersleri var. Hafızlık ve hafızlık tekrarı çalışmaları da yürütülüyor. Açıköğretim ve üniversiteye devam imkânı sağlanıyor, öğrenciler ücretsiz okutuluyor. — [Milli Gazete – Akyazı Şehit Mehmet Çelik Kur'an kursu yeni ilim talebelerini bekliyor](https://www.milligazete.com.tr/akyazi-sehit-mehmet-celik-kuran-kursu-yeni-ilim-talebelerini-bekliyor)
-- Akyazı'daki diğer kurumlar: Akyazı Kıraat Eğitim Derneği / Müderris Rızvan Efendi Kur'an Kursu'nda 39 öğrenciye hafızlık icazet töreni yapıldı (haber yaklaşık 2022). Ayrıca yatılı ve hafızlık proje kursu açılması planlanan bir "Akyazı Kur'an Kursu İlim Merkezi" projesi var; bu henüz bir proje. — [Medyabar – Akyazı Kıraat Eğitim Merkezinde icazet töreni](https://medyabar.com/haber/12164077/akyazi-kiraat-egitim-merkezinde-icazet-toreni); [Sakarya Haber – Akyazı Kur'an Kursu için Hayra Davetlisiniz](https://www.sakaryahaber.com/sakarya/akyazi-kuran-kursu-icin-hayra-davetlisiniz)
+*Belgeler ve ilmî sened (kurumun kendi beyanı, tam metin):*
+- "Program sonunda İslâmî İlimler İcazetnâmesinin yanı sıra Diyanet İşleri Başkanlığı Kur'ân'ı Anlama Programı ve Temel İslâmî İlimler belgesini kazandırmayı… hedefleriz." Ayrıca "açık öğretim programlarını tamamlamalarını destekleriz." — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/); [Katalog](https://www.imamibuharikurankursu.com/wp-content/uploads/2025/04/g.pdf)
+- İlmî sened: "Mahmud Efendi Hazretleri, Hacı Dursun Efendi ve Süleymaniye Medreseleri ile Muhammed Emin Saraç Hocaefendi, Ali Haydar Efendi, Muhammed Zahid Kevserî ve Şeyhülislâm Mustafa Sabri Efendi'ye dayanmaktadır." Hizmet 2025'te "genç hocaefendiler öncülüğünde" başlamış. — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/)
 
-**Başka hafızlık sonrası 4 yıllık programlar (yalnız bağlam; müftülük bağlantıları doğrulanmadı):**
-- Hikem: iki kademeli program. 4 yıllık ilk kademeyi bitirenler isterse 2 yıllık ikinci kademeye devam ediyor. "Program tamamen ücretsizdir." Kayıt duyurusu 2026 tarihli. — [Hikem – Klasik Medrese Kayıtlarımız Başladı (2026)](https://hikem.org.tr/2026/06/01/klasik-medrese-kayitlarimiz-basladi-2026/)
-- Kevseriyye: hazırlık yılı ve ardından 4 yıllık Kur'an, Arapça gramer ve İslami ilimler programı. — [Kevseriyye Medrese Programı Nedir](https://kevseriyye.org/kevseriyye-medrese-programi-nedir)
-- Kefi Kadim Medresesi: Hafızlığını tamamlayanlara açık 4 yıllık program. 4. yılda klasik metinler üzerine ihtisas hedefleniyor. — [Kefi Kadim Medresesi – Hizmetlerimiz](https://www.xn--kefikadimmedresesi-eqd.com.tr/hizmetlerimiz/)
-- Kahramanmaraş: Hafızlığı bitiren 70 öğrenci 4 yıllık Arapça ağırlıklı bir İslami ilimler eğitimini tamamlayıp mezun oldu. — [Haber46](https://www.haber46.com.tr/kahramanmarasta-70-hafizin-4-yillik-egitim-maratonu-mezuniyetle-tamamlandi)
-- Dinibülten, hafızlık sonrası 4 yıllık İslami ilimler programı mezunlarının Diyanet istihdamındaki sorununu ("personel alım çelişkisi") işliyor. Arama özetine göre yazı bu programı Diyanet'in İslami İlimler TÖP'üyle ilişkilendiriyor. Ayrıntı doğrudan okunamadı. — [Dinibülten – Diyanette Personel Alım Çelişkisi](https://www.dinibulten.com/haber/diyanette-personel-alim-celiskisi/12081)
-- Karşı bakış, eleştirel basın: Cumhuriyet, "yasadışı medreselerde 3 bine yakın kız ve erkek çocuğun sözde eğitim gördüğünü" haberleştirdi. Haber "hafızlık sonrası 4 yıllık klasik medrese programı" aramasında çıktı. Kumrulu'yu adıyla anıp anmadığı teyit edilemedi. — [Cumhuriyet](https://www.cumhuriyet.com.tr/turkiye/yasadisi-medreselerde-3-bine-yakin-kiz-ve-erkek-cocuk-sozde-egitim-2215112)
+*Kabul (kurumun kendi beyanı, tam metin):*
+- Hedef kitle: "14-18 yaş aralığında Kur'ân-ı Kerîm hafızı ya da Ku'rân-ı Kerîm'i güzel bir şekilde okuyabilen, ilim okumaya niyetli ve gayretli" öğrenciler. — [Katalog](https://www.imamibuharikurankursu.com/wp-content/uploads/2025/04/g.pdf)
+- Başvurular Google Form üzerinden yapılıyor. Önceki aramada "3. mülakat dönemi" duyurusu görülmüştü (arama özeti). — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/); [Mustafa Sabri Efendi sayfası](https://www.imamibuharikurankursu.com/mustafa-sabri-efendi/)
+
+*Kadro ve işleyiş (kurumun kendi beyanı, tam metin):*
+- Sitede 13 müderris listeleniyor; bunlardan bazıları Abdurreşit Bulut, Emre Küçüksolak, Hüseyin Turan, Mahmut Başeğmez, Selim Boz ve Sinan Durmuş. Ayrıca yaklaşık 40 kişilik bir "İstişare Kurulu" (müderris, vaiz, Kur'an kursu hocası, imam) var. — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/)
+- Bir "Not Bilgilendirme Sistemi" kullanılıyor: "Veliler öğrencilerinin notlarını ve sınıf hocası kanaatini görüntüler; hocalar yalnızca yetkili oldukları derslerde not girişi yapar." Faaliyetler: "İlim halkaları; sohbetler, seminerler, kitap programları", spor ve geziler. — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/)
+
+*İki program (kurumun kendi beyanı, tam metin):*
+- "Her iki programda da Kur'an, Arapça ve temel İslami ilimler birlikte yürütülür; eğitim yoğunluğu ve süresi talebenin tercihine göre şekillenir."
+  - **Ana Program (Medrese Programı), 5 yıl:** "ilmî ve manevî açıdan donanımlı bir hocaefendi yetiştirme"
+  - **Alternatif Program, 3 yıl:** "daha sade bir düzeyde İslâmî İlimleri tahsil etme imkanı"
+  - İkisinde de hafızlık tekrarı (hafız olmayanlar için Kur'an'dan ezberler) ve açık öğretim programları var.
+  - — [imamibuharikurankursu.com](https://www.imamibuharikurankursu.com/); [Katalog](https://www.imamibuharikurankursu.com/wp-content/uploads/2025/04/g.pdf)
+
+*Ana Program (5 yıl): yıl yıl kitap listesi.* Kaynak: sitenin "Müfredatı aç" bölümündeki görsel ve katalog. Her yıl 1. ve 2. döneme ayrılıyor; aşağıda iki dönem birleştirildi. — [Ana Program müfredat görseli](https://www.imamibuharikurankursu.com/wp-content/themes/imam-buhari/assets/mufredat-ana-hd.png); [Katalog](https://www.imamibuharikurankursu.com/wp-content/uploads/2025/04/g.pdf)
+- **1. sene**
+  - Dil: Emsile, Binâ, Avâmil, Kavâidü'l-Müyessere (1. dönem); Avâmil, Maksûd, Kavâidü'l-Müyessere (2. dönem)
+  - Muhadese: Silsiletü'l-Lisân, Kasasu'n-Nebiyyîn
+  - Fıkıh: İlmihâl
+  - Hadis: Zâdü't-Tâlibîn; hadis ezberi
+  - Tasavvuf-ahlak: Nasihat, Âdâb
+  - Diğer: meslekî eğitim ezberleri, seçme dînî meseleler; Tarih-i İslâm, Siyer-i Nebî
+- **2. sene**
+  - Dil: Tuhfetü's-Seniyye; İzhâr; Âmil / Âmil-Ma'mûl-İ'râb; Terkib
+  - Muhadese: Silsiletü'l-Lisân
+  - Fıkıh: Muhtasaru'l-Kudûrî
+  - Tefsir: Kur'ân-ı Kerîm metni
+  - Hadis: Zâdü't-Tâlibîn; hadis ezberi
+  - Kelam: Tahâvî veya Türkçe akaid kitabı
+  - Tasavvuf: Mektûbât
+  - Usul: Usûl-i hadis, Teysîru Mustalahi'l-Hadîs
+- **3. sene**
+  - Dil: Kâfiye / Katru'n-Nedâ; Belâğatü'l-Vâdıha; Hitabet
+  - Muhadese: Silsiletü'l-Lisân
+  - Fıkıh: Muhtasaru'l-Kudûrî
+  - Tefsir: Kur'ân-ı Kerîm metni
+  - Hadis: Müslim; hadis tarihi
+  - Kelam: Emâlî ve kelam tarihi
+  - Tasavvuf: Risâle-i Kutsiyye ve seçme beyit ezberi
+  - Usul: Usûl-i fıkıh ("Zâd"); fıkıh tarihi
+- **4. sene**
+  - Dil: Telhîsü'l-Miftâh
+  - Muhadese: Silsiletü'l-Lisân
+  - Fıkıh: el-İhtiyâr li-Ta'lîli'l-Muhtâr; güncel fıkhî meseleler
+  - Tefsir: Kur'ân-ı Kerîm metni; tefsir tarihi ve usulü; Nesefî ve seçme tefsirler
+  - Hadis: Müslim
+  - Kelam: Şerhu's-Suğrâ's-Suğrâ; güncel itikadî meseleler
+  - Tasavvuf-ahlak: Şerhu Risâleti'l-Ahlâk (Taşköprî); Hikem-i Atâiyye; tasavvuf tarihi
+  - Mantık: İsâgûcî; Münâzara – Vaziyye (Taşköprî)
+- **5. sene**
+  - Arapça: tercüme; güncel Arapça metinler
+  - Fıkıh: el-İhtiyâr; Hidâye; Ferâiz (Rahabiyye)
+  - Tefsir: Beyzâvî; ahkâm âyetleri (Sâbûnî)
+  - Hadis: ahkâm hadisleri (Bulûğu'l-Merâm); hadis ezberi tekrarı
+  - Kelam: el-Bidâye fî Usûli'd-dîn
+  - Tasavvuf: Mektûbât, Riâye ve Kitâbü'z-Zühd'den seçmeler
+  - Usul ve mantık: Usûl-i fıkıh (Mirkât/Menâr); mantık şerhi (Îzâhu'l-Mübhem ale's-Süllem); Mecelle; Medhal (Türkmânî); usûl-i hadis (İrşâdu Tullâbi'l-Hakâik)
+  - Diğer: yaşayan dünya dinleri
+
+*Alternatif Program (3 yıl): yıl yıl kitap listesi.* — [Alternatif Program müfredat görseli](https://www.imamibuharikurankursu.com/wp-content/themes/imam-buhari/assets/mufredat-alternatif-hd.png); [Katalog](https://www.imamibuharikurankursu.com/wp-content/uploads/2025/04/g.pdf)
+- **1. sene**
+  - Dil: Arapça dil bilgisi (Emsile, Binâ, Avâmil); sarf tekrarı; Kavâidü'l-Müyessere
+  - Muhadese: modern Arapça; Kasasu'n-Nebiyyîn
+  - Fıkıh: İlmihâl
+  - Tefsir: Meal (2. dönem)
+  - Hadis: Zâdü't-Tâlibîn; hadis ezberi
+  - Tasavvuf-ahlak: Nasihat, Âdâb, sohbet
+  - Diğer: meslekî ezberler, seçme dînî meseleler; **DHBT**; Siyer-i Nebî
+- **2. sene**
+  - Dil: sarf ve nahiv tekrarı; Nahvü'l-Vâdıh
+  - Muhadese: muhadese, modern Arapça
+  - Fıkıh: Nûru'l-Îzâh; İslâm ibadet esasları; İslâm hukukuna giriş
+  - Tefsir: Meal
+  - Hadis: Zâdü't-Tâlibîn
+  - Kelam: Türkçe akaid
+  - Tasavvuf: Mektûbât
+  - Usul: hadis tarihi ve usulü; tefsir tarihi ve usulü
+  - Diğer: **KPSS**
+- **3. sene**
+  - Dil: Terkib
+  - Fıkıh: Muhtasaru'l-Kudûrî; günümüz/güncel fıkıh meseleleri
+  - Tefsir: Safvetü't-Tefâsîr
+  - Hadis: Zâdü't-Tâlibîn
+  - Kelam: Nesefî Akaidi; güncel itikat meseleleri; kelama giriş
+  - Tasavvuf: Risâle-i Kutsiyye, seçme beyitler, Hikem-i Atâiyye
+  - Diğer: İslâm mezhepler tarihi; **KPSS**; yaşayan dünya dinleri; hitabet
+
+**B) İLAM Lise, Aziz Mahmud Hüdayi Vakfı, İstanbul**
+
+*Kurumun tanımı (tam metin):*
+- Vakfın kendi beyanı: "İlam Lise Programı; hafızlığını bitirmiş lise öğrencilerine yönelik İslami ilimler programı". Amacı "hafızlığı bitirmiş talebelere âlim olma yolunda ihtiyaç duydukları Arapça ve diğer âlet ilimlerini öğretmek, tefekkür kabiliyetlerini geliştirmek, şer'î ilimler sahasında ihtisas yapmaları için gerekli alt yapıyı sağlamak". Aynı sayfada İlam Akademi, "açık öğretim yoluyla eğitim alan lisans dönemi öğrencilerine" yönelik "5 yıllık ilahiyat destek programı" olarak geçiyor. — [Hüdayi Vakfı – Akademiler](https://www.hudayivakfi.org/akademiler)
+
+*Yapı ve haftalık ders saatleri* (tam metin; İslam ve İhsan, 30.04.2025). Öğrenciler "imam-hatip açık lise 1. sınıfa kayıt yaptırılıp, Diyanet'in 'hafızlık tekrar' programına dâhil" ediliyor. — [İslam ve İhsan – İLAM Lise Hafızlık Sonrası İslami İlimler Programı](https://www.islamveihsan.com/ilam-lise-hafizlik-sonrasi-islami-ilimler-programi.html)
+- **1. yıl (hazırlık):** Dersler Aziz Mahmud Hüdayi Erkek Kur'an Kursu'nda (Ümraniye) yapılıyor. Program cumartesi dahil 6 gün, haftada 45 saat. Cumartesi imam-hatip yüz yüze derslerinden önce akademik sınav yapılıyor. Yaz döneminde 1 aylık Arapça kampı var, 70 ortalamayı geçen öğrenci sonraki yıla geçiyor.
+  - İlam dersleri (27 saat): hafızlık tekrarı 10, tecvid-talim 2, siyer 4+2, ilmihal 2, klasik Arapça 2, modern Arapça 2, mahfuzat 2, kitap okuma.
+  - Akademik dersler (20 saat): Türk dili ve edebiyatı 4, matematik 4, biyoloji, fizik, kimya, İngilizce, coğrafya ve tarih 2'şer saat.
+  - İmam-hatip yüz yüze dersleri (cumartesi, 4 saat): Kur'an 2, Arapça 2.
+- **2. yıl (Arapça hazırlık):** Haftada 35 saat, 40 hafta. Hedef "Miftahul-Arabiyye B2 seviyesi". Açık lise 2. sınıfla birlikte yürüyor.
+  - Dersler: hafızlık tekrarı 5, siyer salon dersi 2, nebiler silsilesi 3, kitap takibi 2, kıraat ve kitabet 8, muhadese ve istima 8, Arapça giriş 3, Arapça gramer 4.
+- **3. yıl (İslami ilimler):** 32 hafta, haftada 35 saat. Her cumartesi sınav var, geçme notu 70.
+  - Dersler: hafızlık tekrarı 5, siyer 2, Arapça gramer 4, fıkıh 4, tefsir 3, hadis usulü 2, akaid 2, Arapça metin 4, hitabet 3, hadis 3, talim 3.
+- **Sonrası:** "Üniversite Hazırlık Programı ya da İLAM Akademi İhtisas Programı". İhtisasa alan sınavıyla seçiliyor ve süresi 3 yıl.
+
+*Kabul (tam metin):*
+- Şartlar: "Erkek olmak. Hafızlık belgesini almış olmak. İmam-hatip açık liseye yeni kayıt yaptırmaya hakkı olmak. Ön kabul programına katılıp mülakattan geçmiş olmak." — [İslam ve İhsan](https://www.islamveihsan.com/ilam-lise-hafizlik-sonrasi-islami-ilimler-programi.html)
+- Ön kabul programı 1 hafta sürüyor, günde 6 saat. Dersler: Kur'an, klasik Arapça, modern Arapça, siyer, akaid, ilmihal.
+- Değerlendirme beş başlıkta yapılıyor: "Sınıftaki ders tutumları, Mülakat durumu, Yurttaki durumları, İmtihan neticeleri, Genel uyumu".
+- İstenen belgeler: kimlik fotokopisi, öğrenci belgesi, sağlık raporu, hafızlık belgesi fotokopisi, referans mektubu.
+- — [İslam ve İhsan](https://www.islamveihsan.com/ilam-lise-hafizlik-sonrasi-islami-ilimler-programi.html)
+
+*Diğer:*
+- İLAM Lise 2017'den beri Hüdayi Vakfı bünyesinde. "Açık liseye kaydolmuş öğrencilerin, ilmî ve irfânî bakımdan donanımlarını sağlamak amacıyla kurulmuştur." İki program halinde yürütülüyor (2023 duyurusu). — [İslam ve İhsan – İlam Lise Başvuruları](https://www.islamveihsan.com/ilam-lise-basvurulari.html)
+- Resmî İLAM sitesinde "hafızlık şartı aranmaksızın" lise öğrencilerine yönelik ikinci bir yol olduğu görülüyor (arama özeti; ilam.org.tr okunmadı). — [ilam.org.tr](https://ilam.org.tr/ilam-lise-lise-ogrencilerine-yonelik-islami-ilimler-programi.html)
+
+**C) Akyazı (Sakarya): Şehit Mehmet Çelik Kur'an Kursu (arama özeti; Milli Gazete okunmadı)**
+- Habere göre kurs müftülüğe bağlı ve Diyanet'ten Kur'an kursu diploması veriyor. 4 yıllık bir "Arapça ve İslami İlimler" bölümü var; dersler Sarf-Nahiv, Akaid, Fıkıh, Tefsir, Hadis ve Kelam. Ayrıca hafızlık tekrarı yapılıyor, açıköğretim ve üniversite imkânı sunuluyor, eğitim ücretsiz. — [Milli Gazete](https://www.milligazete.com.tr/akyazi-sehit-mehmet-celik-kuran-kursu-yeni-ilim-talebelerini-bekliyor)
+- Akyazı'daki diğer kurumlar: Akyazı Kıraat Eğitim Derneği / Müderris Rızvan Efendi Kur'an Kursu'nda 39 hafıza icazet verildi (yaklaşık 2022). — [Medyabar](https://medyabar.com/haber/12164077/akyazi-kiraat-egitim-merkezinde-icazet-toreni); [Sakarya Haber](https://www.sakaryahaber.com/sakarya/akyazi-kuran-kursu-icin-hayra-davetlisiniz)
+
+**D) Başka hafızlık sonrası programlar (yalnız bağlam; arama özeti, okunmadı)**
+- Hikem: 4 + 2 yıl, ücretsiz, 2026 kaydı. — [Hikem](https://hikem.org.tr/2026/06/01/klasik-medrese-kayitlarimiz-basladi-2026/)
+- Kevseriyye: hazırlık + 4 yıl. — [Kevseriyye](https://kevseriyye.org/kevseriyye-medrese-programi-nedir)
+- Kefi Kadim Medresesi: 4 yıl. — [Kefi Kadim](https://www.xn--kefikadimmedresesi-eqd.com.tr/hizmetlerimiz/)
+- Kahramanmaraş: 70 hafız 4 yıllık bir eğitimi tamamladı. — [Haber46](https://www.haber46.com.tr/kahramanmarasta-70-hafizin-4-yillik-egitim-maratonu-mezuniyetle-tamamlandi)
+- Mezunların istihdamı: Dinibülten bu konuyu "personel alım çelişkisi" olarak işliyor. — [Dinibülten](https://www.dinibulten.com/haber/diyanette-personel-alim-celiskisi/12081)
+- Eleştirel bakış: Cumhuriyet "yasadışı medreseler" haberini yaptı. Kumrulu'nun haberde anılıp anılmadığı teyit edilmedi. — [Cumhuriyet](https://www.cumhuriyet.com.tr/turkiye/yasadisi-medreselerde-3-bine-yakin-kiz-ve-erkek-cocuk-sozde-egitim-2215112)
 
 ### Inferences
-- "Müftülük bağlantılı klasik medrese" kalıbında iki tip var. (a) Resmî kurs çatısı altında Diyanet'in Kur'an'ı Anlama ve İslami İlimler TÖP belgelerini veren, üstüne kendi "icazetname"sini ekleyen hibrit yapı: İmam-ı Buhari ve büyük olasılıkla Akyazı. (b) Resmî bağlantısını öne çıkarmayan, "Osmanlı/klasik medrese" kimliğiyle hayırsever finansmanlı yapı: Kumrulu'nun kamuya açık yüzü. Bu ayrım kamuya açık beyanlara dayanıyor. Kurumların fiilî hukuki statüsü teyit edilmedi.
-- Örgün eğitim sorunu açık imam-hatip lisesi ya da açıköğretim ile çözülüyor (İLAM Lise, Akyazı). Kumrulu'nun 14–18 yaş İslami ilimler talebeleri için benzer bir düzenleme olup olmadığı belirsiz.
+- Üç model karşılaştırılabilir:
+  - **(a) Resmî kurs + Diyanet belgeleri + kendi icazetnamesi + klasik kitap dizisi:** İmam-ı Buhari. Ana programı İstanbul medrese tertibine (Emsile → Kâfiye → Telhîs; İlmihâl → Kudûrî → İhtiyâr → Hidâye; Beyzâvî; Müslim) dayanıyor. Bunun yanına modern ders kitapları (Kavâidü'l-Müyessere, Silsiletü'l-Lisân, Belâğatü'l-Vâdıha) ve "güncel meseleler" dersleri eklenmiş.
+  - **(b) Vakıf + açık imam-hatip lisesi + Diyanet hafızlık tekrar programı + modern Arapça ağırlıklı dizi:** İLAM Lise. Klasik kitap adı vermiyor, Miftâhu'l-Arabiyye seviyelerini kullanıyor.
+  - **(c) Dernek çatısı altında, kendi "klasik medrese tertibi" ile yürüyen, Diyanet/MEB bağlantısını kamuya açık olarak belirtmeyen yapı:** Kumrulu.
+- İmam-ı Buhari'nin alternatif programında **DHBT ve KPSS** dersleri var. Bu, programın Diyanet istihdamına (imam-hatip, müezzin, Kur'an kursu öğreticisi kadrolarına) açıkça yönlendirildiğini gösteriyor. Klasik dizi ile resmî kariyer yolunun bilinçli olarak birleştirildiğinin somut bir örneği.
+- İmam-ı Buhari "Temel İslâmî İlimler belgesi"ni kendi müfredatına ek olarak vaat ediyor. Bu, Diyanet'in İslami İlimler TÖP'ünün müftülük denetiminde aynı çatı altında **paralel/ek** olarak yürütüldüğünü düşündürüyor. Kurs TÖP'ü klasik dizinin yerine koymuyor, onu bir belge katmanı olarak ekliyor. Bu bir çıkarımdır; kurs TÖP ile kendi müfredatı arasındaki ders eşleşmesini açıklamıyor.
 
 ### Gaps
-- İmam-ı Buhari'nin yıl yıl kitap listesi, süre, yaş sınırı ve ücret bilgisi bulunamadı (site engelli).
-- İLAM Lise'de okutulan kitap adları, burs ve yatılılık bilgisi bulunamadı.
-- Akyazı Şehit Mehmet Çelik Kur'an Kursu'nun kitap listesi ve günlük programı bulunamadı. Ayrıca görev tanımındaki "önceki notlarda geçen Akyazı kursu"nun bu kurs mu olduğu kesin değil; Akyazı'da birden fazla kurs var.
+- İmam-ı Buhari'nin günlük ders saatleri, yatılılık durumu, ücret, öğrenci sayısı ve "Eman Vakfı" ile hukuki ilişkisi: sitede ve katalogda yok.
+- İLAM Lise'de klasik kitap adları, yatılılık ve ücret bilgisi bulunamadı. Metinde "yurttaki durumları" geçmesi yurt olduğunu düşündürüyor.
+- Akyazı kursunun kitap listesi ve günlük programı bulunamadı; Milli Gazete okunmadı. Ayrıca görev tanımındaki "önceki notlarda geçen Akyazı kursu"nun bu kurs olup olmadığı kesin değil.
