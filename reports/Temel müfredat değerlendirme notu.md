@@ -5,7 +5,7 @@ Bütüncül değerlendirme notu
 :::
 
 ::: {.kunye}
-Ortak değerlendirme toplantısı için hazırlanmıştır · Aralık 2026
+Ortak değerlendirme toplantısı için · Aralık 2026
 :::
 
 ::: {.kutu}
@@ -17,7 +17,7 @@ Ortak değerlendirme toplantısı için hazırlanmıştır · Aralık 2026
 
 - *Program:* resmî metinde yazanlar;
 - *hesap:* ders çizelgelerinden hesaplananlar;
-- *değerlendirme:* bu notun görüşü.
+- *değerlendirme:* kişisel görüş.
 
 Sayfa numaralı atıflar ayrıntılı raporda.
 :::
@@ -29,18 +29,18 @@ Sayfa numaralı atıflar ayrıntılı raporda.
 - **Olmazsa olmazlar:** müfredatın içinde hıfz; sayfa planıyla desteklenen kitap bitirme; alet ilimlerinde tek ve kesintisiz dizi; usul, ileri akaid ve ahlak; açık ölçme ölçütleri; anlamlı bir belge.
 - **Güçlü yönler:** klasik omurganın resmîleşmesi, bütünlük, dil becerisi, aşamalılık.
 - **Eksik yönler:** birinci yılda hıfzın program dışı kalması; belirsiz plan ve ölçme; usul, kelâm, belagat ve tasavvufta boşluk; fıkıhta yetersiz saat; zayıf belge.
-- **Öneri:** tabanı koruyup güçlendirmek; kararları sahadaki hocalarla istişareden sonra vermek.
+- **Önerim:** tabanı koruyup güçlendirmek; kararları sahadaki hocalarla istişareden sonra vermek.
 :::
 
-## 1. Özde ne kavradık
+## 1. Özde kavrananlar
 
-Program metinlerinin dili modern: kazanım, kredi, dönem. Ama müfredatın özü klasik. Dört yıllık okumadan altı temel kavrayış çıkardık.
+Program metinlerinin dili modern: kazanım, kredi, dönem. Ama müfredatın özü klasik. Dört yıllık okumadan altı temel kavrayış çıkıyor.
 
 1. **Müfredatın asıl birimi kitaptır.**
    - İslami İlimler’de ders düzeyinde kazanım yok, yalnız 31 genel kazanım var. Kur’an’ı Anlama’da 60 alan kazanımı var.
    - Sayfa planı ve ölçme ölçütü verilmiyor.
    - Programı fiilen kitap sırası ve “temel kaynakların bitirilmesi hedeflenmeli” ilkesi belirliyor (program).
-   - Bu, bir *yeterlik* müfredatı değil, bir *tamamlama* müfredatı.
+   - Bence bu, bir *yeterlik* müfredatı değil, bir *tamamlama* müfredatı.
 2. **Mimari: önce alet, sonra metin.**
    - Arapça birinci yılın tamamını alıyor (852 saat). Sonraki yıllarda 288, 288 ve 72 saate iniyor.
    - Tefsir ve hadis sıfırdan başlıyor; son yılda 216 ve 200 saate çıkıyor (hesap).
@@ -60,7 +60,7 @@ Program metinlerinin dili modern: kazanım, kredi, dönem. Ama müfredatın öz�
    - İçerik tartışmalarına ve itikadi tartışmalara girilmiyor.
    - Türkçe tefsirler, Din İşleri Yüksek Kurulu ve “günümüz şartları” öne çıkıyor.
 
-   Ortaya çıkan fikriyat şu: ihtilafı dışarıda tutan, ilmihal ve irşad odaklı, kurumsal bir din eğitimi (değerlendirme).
+   Bana göre buradan çıkan fikriyat şu: ihtilafı dışarıda tutan, ilmihal ve irşad odaklı, kurumsal bir din eğitimi.
 6. **İçerik medrese, statü kurs.**
    - Öğrenci dört yıl Kâfiye, el-Muhtâr, Minhâc ve Riyâz okuyor.
    - 2026-27 kurallarına göre bu öğrenciye resmî olarak yalnız “Katılım Belgesi” veriliyor.
@@ -68,12 +68,14 @@ Program metinlerinin dili modern: kazanım, kredi, dönem. Ama müfredatın öz�
 
 ## 2. Dönem okumalarının değerlendirmesi
 
-| Yıl | Okumalar (saat) | Değerlendirme |
+Aşağıdaki tabloda her yılın okumaları ve bu okumalara dair değerlendirmem yan yana verildi.
+
+| Yıl | Okumalar (saat) | Değerlendirmem |
 |------|--------------|------------------|
 | **1. yıl** Kur’an’ı Anlama, 852 s. | **Sarf:** Emsile, Binâ → Maksûd (120). **Nahiv:** Kavâidü’l-Müyessere I–III → Avâmil (252). **Okuma:** 5 kıssa ve 60 metin (248). **Muhadese, istima’, yazma:** 232 | **Güçlü:** Sarf dizisi geleneksel ve sağlam. Kıssalarla yavaş, sonra hızlı okuma iyi kurgulanmış. **Sıkışık:** Avâmil 78 saate sığdırılmış; program da “belirlenen sürede bitirilmesi” gerektiğini ayrıca vurguluyor. Okul dönemlerinde muhadese haftada 2 saat; konuşma yükü yaz kampına yığılmış. **En büyük risk:** hafız bir yıl boyunca tilavet dersi almıyor; hıfz “program dışı” bırakılmış. |
-| **2. yıl** Program I, 852 s. | **Sarf:** Tasrîfu’l-İzzî (72). **Nahiv:** Tuhfetü’s-Seniyye → İzhâr (216). **Tefsir:** Sâbûnî, Fâtiha–Enfâl (132). **Hadis:** Riyâz, bab 1–59 (116). **Fıkıh:** Nûru’l-Îzâh + Gâyetü’l-İhtisâr (100). **Akaid:** Cevâhir (84). **Siyer:** 48. **Tilavet:** 1–10. cüz (84) | **Uygun:** İzzî Maksûd’dan, İzhâr da Avâmil’den hemen sonra geliyor; bu klasik sıraya uygun. **Geri adım:** Avâmil’den sonra Âcurrûmiyye şerhine (Tuhfe) dönülüyor; Âcurrûmiyye bir başlangıç metni. **Yük:** fıkıhta iki metin 100 saatte okunuyor. Hanefî metin tamamen, Şâfiî metin yalnız ibadât kısmıyla okunuyor (çıkarım). **Hız:** tefsir saatte yaklaşık 9 ayet (hesap). |
+| **2. yıl** Program I, 852 s. | **Sarf:** Tasrîfu’l-İzzî (72). **Nahiv:** Tuhfetü’s-Seniyye → İzhâr (216). **Tefsir:** Sâbûnî, Fâtiha–Enfâl (132). **Hadis:** Riyâz, bab 1–59 (116). **Fıkıh:** Nûru’l-Îzâh + Gâyetü’l-İhtisâr (100). **Akaid:** Cevâhir (84). **Siyer:** 48. **Tilavet:** 1–10. cüz (84) | **Uygun:** İzzî Maksûd’dan, İzhâr da Avâmil’den hemen sonra geliyor; bu klasik sıraya uygun. **Geri adım:** Avâmil’den sonra Âcurrûmiyye şerhine (Tuhfe) dönülmesini bir geri adım olarak görüyorum; Âcurrûmiyye bir başlangıç metni. **Yük:** fıkıhta iki metin 100 saatte okunuyor. Hanefî metin tamamen, Şâfiî metin yalnız ibadât kısmıyla okunuyor (çıkarım). **Hız:** tefsir saatte yaklaşık 9 ayet (hesap). |
 | **3. yıl** Program II, 852 s. | **Arapça:** Şerhu Katri’n-Nedâ (240) → Kavâidü’l-İ’râb (48). **Tefsir:** Sâbûnî, Tevbe–Rûm (164). **Hadis:** Riyâz devamı (116). **Fıkıh:** el-Muhtâr + Minhâc; ibadât tekrarı, muamelat, yargı (116). **Akaid:** Bâbertî, Tahâvî şerhi (68). **Ahlak:** 16. **Tilavet:** 11–20. cüz | **İsabetli:** Bâbertî şerhi iyi bir Mâtürîdî-Hanefî kelâm seçimi; ancak 68 saatte bitirilmesi yoğun. **Tekrar:** Katr’a ayrılan 240 saat dizinin en büyük Arapça bloğu. İzhâr’dan sonra Katr, ardından Kâfiye ile nahiv bir kez daha baştan işleniyor. **Sığlık riski:** ibadât ikinci metinle tekrar ediliyor; muamelat ve yargı da aynı 116 saate sığdırılmış. **Sembolik:** ahlak 16 saat. |
-| **4. yıl** Program III, 852 s. | **Arapça:** Kâfiye (72). **Tefsir:** Sâbûnî, Lokmân–Nâs (216). **Hadis:** Riyâz no. 1516–1903 (200). **Fıkıh:** el-Muhtâr + Minhâc; aile, ceza, ferâiz (100). **Belagat:** el-Belâğatü’l-Müyessere (132). **Mantık:** İsâgûcî (48). **Tilavet:** 21–30. cüz | **İddialı:** Kâfiye’nin tek dönemde, haftada 4 saatle (Alternatif-II’de 54 saat) bitirilmesi; bu istişarede sınanmalı. **Aşınma:** Arapça dersi son yılda neredeyse bitiyor; dil becerisinin korunması yine “program dışı” bırakılmış. **Boşluk:** belagat modern bir kitapla veriliyor, Telhîs yok; mantık yalnız yazın 48 saat. **Güçlü bitiş:** üç hatim kapanıyor. |
+| **4. yıl** Program III, 852 s. | **Arapça:** Kâfiye (72). **Tefsir:** Sâbûnî, Lokmân–Nâs (216). **Hadis:** Riyâz no. 1516–1903 (200). **Fıkıh:** el-Muhtâr + Minhâc; aile, ceza, ferâiz (100). **Belagat:** el-Belâğatü’l-Müyessere (132). **Mantık:** İsâgûcî (48). **Tilavet:** 21–30. cüz | **İddialı:** Kâfiye’nin tek dönemde, haftada 4 saatle (Alternatif-II’de 54 saat) bitirilmesini iddialı buluyorum; bunun istişarede sınanması gerekir. **Aşınma:** Arapça dersi son yılda neredeyse bitiyor; dil becerisinin korunması yine “program dışı” bırakılmış. **Boşluk:** belagat modern bir kitapla veriliyor, Telhîs yok; mantık yalnız yazın 48 saat. **Güçlü bitiş:** üç hatim kapanıyor. |
 
 Kur’an’ın tamamı 512 saatte tefsir ediliyor. Ortalama hız saatte 12 ayet; Program I’de 9, sonraki iki yılda 13–14 ayet (hesap). Fıkıhta dört metne toplam 316 saat ayrılıyor. Karşılaştırma için İmam-ı Buhari yalnız Hanefî dizisinde Kudûrî’ye iki, el-İhtiyâr’a iki yıl veriyor.
 
@@ -83,12 +85,12 @@ Kur’an’ın tamamı 512 saatte tefsir ediliyor. Ortalama hız saatte 12 ayet;
 - **Sarmal tekrar:** her geçişte derinleşen ve unutmayı önleyen bir yapı.
 - **Melez dizi:** Üç ayrı hat yan yana konmuş: modern hat (Kavâidü’l-Müyessere), Osmanlı hattı (Avâmil → İzhâr → Kâfiye) ve Arap şerh hattı (Âcurrûmiyye → Katr). Saat sınırlı olduğu için her kitap aceleyle bitiriliyor.
 
-Kanaatimiz şu: tek bir hat seçilmeli ve saat o hatta yoğunlaştırılmalı. Bu, sahadaki müderrislerle istişare edilmesi gereken ilk konu.
+Kanaatim şu: tek bir hat seçilmeli ve saat o hatta yoğunlaştırılmalı. Bunu sahadaki müderrislerle istişare edilmesi gereken ilk konu olarak görüyorum.
 :::
 
 ## 3. Olmazsa olmazlar
 
-Hangi kitaplar seçilirse seçilsin, bir temel müfredatın vazgeçmemesi gereken unsurlar aşağıda. Her madde ya programın kendi güçlü yanından ya da sahadaki ortak uygulamadan çıkıyor.
+Hangi kitaplar seçilirse seçilsin, bir temel müfredatın vazgeçmemesi gerektiğine inandığım unsurlar şunlar. Her madde ya programın kendi güçlü yanına ya da sahadaki ortak uygulamaya dayanıyor.
 
 1. **Hıfz müfredatın içinde olmalı.**
    - Birinci yıl dâhil her yıl, saati ve ölçümü olan bir hıfz takibi gerekli.
@@ -101,16 +103,16 @@ Hangi kitaplar seçilirse seçilsin, bir temel müfredatın vazgeçmemesi gereke
    - Nahivde tek bir hat seçilmeli ve sonuna kadar götürülmeli.
 4. **Metin dersinde terkib ve i’rab yapılmalı.**
    - Alet yıllarında okunan metnin tahlili dersin parçası olmalı.
-   - “Gramer geride” ilkesi metin derslerinde geçerli olabilir, alet derslerinde değil.
+   - “Gramer geride” ilkesi bence metin derslerinde geçerli olabilir, alet derslerinde değil.
 5. **Usûl ilimleri kısa metinlerle de olsa yer almalı.**
    - Usûl-i fıkıh, usûl-i hadis ve usûl-i tefsir için birer temel metin gerekli.
-   - İncelediğimiz saha kurumları bu boşluğu dolduruyor. Örneğin İmam-ı Buhari Teysîr ve Mirkât / Menâr okutuyor.
+   - İncelenen saha kurumları bu boşluğu dolduruyor. Örneğin İmam-ı Buhari Teysîr ve Mirkât / Menâr okutuyor.
 6. **Akaidde Mâtürîdî zinciri tamamlanmalı.** Tahâvî şerhinden sonra Nesefî akaidi (Şerhu’l-Akâid) ya da Emâlî düzeyinde bir metin okutulmalı.
 7. **Ahlak ve tezkiye boyutu olmalı.**
    - 16 saatlik ahlak dersi yerine her yıla yayılmış bir ahlak ve âdâb metni ile hoca gözetimi gerekli.
    - Sahada ortak ilke: “Önce ahlak, sonra ilim.”
 8. **Ders talebe tarafından hocaya anlatılmalı ve müzakere edilmeli.**
-   - Bu, geleneksel usulün en verimli unsuru ve ölçmeye de doğal bir zemin sağlıyor.
+   - Bunu geleneksel usulün en verimli unsuru olarak görüyorum; ölçmeye de doğal bir zemin sağlıyor.
    - İsmailağa medreselerinin sırası: mütalaa, ders, talebenin dersi anlatması, müzakere, ezber.
 9. **Açık ölçme ölçütleri olmalı.**
    - Okuma, terkib, ezber ve anlama için dönem sonu ölçütleri belirlenmeli.
@@ -120,6 +122,8 @@ Hangi kitaplar seçilirse seçilsin, bir temel müfredatın vazgeçmemesi gereke
     - Dört yıllık emeğin karşılığı katılım belgesinden fazlası olmalı: bir icazet ya da tanınan bir belge.
 
 ## 4. Güçlü yönler
+
+Müfredatta korunması gerektiğini düşündüğüm güçlü yanlar:
 
 - **Klasik omurga resmîleşmiş.** Emsile’den Kâfiye’ye, Nûru’l-Îzâh’tan Minhâc’a sıra kitapları ana kaynak. Resmî çizgi ile geleneksel çizgi alet kitaplarında aynı yolu izliyor.
 - **Bütünlük var.** Dört paralel hatim sayesinde öğrenci hiçbir alanda yarım kalmıyor.
@@ -131,6 +135,8 @@ Hangi kitaplar seçilirse seçilsin, bir temel müfredatın vazgeçmemesi gereke
 - **Şeffaf.** Program yayımlanmış ve denetlenebilir.
 
 ## 5. Eksik ve zayıf yönler
+
+Gördüğüm eksik ve zayıf yönler:
 
 - **Hıfz programın dışında:** birinci yılda hıfzın korunması için ders yok.
 - **Plan ve ölçme belirsiz:**
@@ -152,12 +158,12 @@ Hangi kitaplar seçilirse seçilsin, bir temel müfredatın vazgeçmemesi gereke
 - **Öğretici niteliği tanımsız:** programda tanımlanmıyor; yalnız uygulama esaslarında bir öncelik sırası var.
 - **Belge zayıf:**
   - dört yılın karşılığı katılım belgesi ve bu belgenin istihdamda karşılığı yok;
-  - bu durum devam ve motivasyon riskini artırıyor (değerlendirme).
+  - bu durumun devam ve motivasyon riskini artırdığını düşünüyorum.
 - **Veri yok:** İslami İlimler’in öğrenci ve mezun sayıları yayımlanmamış, bu yüzden uygulamanın etkisi ölçülemiyor.
 
 ## 6. Sahadan çıkan dersler
 
-| Kurum | Ne yapıyor | Bizim için dersi |
+| Kurum | Ne yapıyor | Çıkardığım ders |
 |-----|-------------|-----------|
 | **İmam-ı Buhari** (müftülüğe bağlı) | Diyanet programının üstüne 5 yıllık klasik dizi koyuyor: usul, tasavvuf, Hidâye, Mecelle. Kendi icazetini ve Diyanet belgesini birlikte veriyor. | Resmî çekirdek bir taban; boşlukları kurumlar dolduruyor ve süre 5 yıla çıkıyor. |
 | **İsmailağa** medreseleri | Sınıf yok, ilerleme kitap bitirmeye bağlı. Talebe dersi hocaya anlatıyor, müzakere ediliyor; icazet silsileyle veriliyor. | Yöntem ve icazet, kitap listesi kadar belirleyici. |
@@ -167,7 +173,7 @@ Hangi kitaplar seçilirse seçilsin, bir temel müfredatın vazgeçmemesi gereke
 
 ## 7. İstişare önerisi ve ortak değerlendirme için sorular
 
-Bu not hazırlanırken sahadaki hocalarla henüz görüşülmedi. Ortak değerlendirmeden önce şu çevrelerle kısa görüşmeler yapılmasını öneriyoruz:
+Buradaki yargıları ortak değerlendirmeden önce sahadaki hocalarla sınamak istiyorum. Bunun için şu çevrelerle kısa görüşmeler yapılmasını öneriyorum:
 
 - Kur’an’ı Anlama ve İslami İlimler programını fiilen okutan müftülük kursu öğreticileri;
 - Dini Yüksek İhtisas Merkezi hocaları: ihtisasa gelen öğrencinin eksikleri neler?
@@ -175,7 +181,7 @@ Bu not hazırlanırken sahadaki hocalarla henüz görüşülmedi. Ortak değerle
 - ilahiyat fakültelerinden Arapça öğretimi ve din eğitimi akademisyenleri;
 - programı bitirmiş öğrenciler.
 
-Görüşmelerde ve ortak toplantıda karara bağlanması gereken sorular:
+Görüşmelerde ve ortak toplantıda karara bağlanmasını önerdiğim sorular:
 
 1. Avâmil 78 saatte, Kâfiye 72 saatte fiilen bitiyor mu?
 2. Nahivde altı kitaplık dizi korunmalı mı, yoksa tek hat mı seçilmeli? Tek hat seçilecekse Osmanlı sırası mı, Arap şerh sırası mı?
@@ -188,15 +194,15 @@ Görüşmelerde ve ortak toplantıda karara bağlanması gereken sorular:
 ## 8. Genel kanaat
 
 ::: {.kutu}
-Diyanet’in temel müfredatı medrese kitaplarını resmî bir çatı altında yeniden okutmayı başarmış, dengeli ve şeffaf bir taban. Zayıf noktası kitap seçimi değil; saat dağılımı, nahivdeki melez sıra, plan ve ölçme eksikliği ile belgenin karşılıksızlığı.
+Kanaatimce Diyanet’in temel müfredatı, medrese kitaplarını resmî bir çatı altında yeniden okutmayı başarmış, dengeli ve şeffaf bir taban. Zayıf noktası bence kitap seçimi değil; saat dağılımı, nahivdeki melez sıra, plan ve ölçme eksikliği ile belgenin karşılıksızlığı.
 
-Kanaatimizce yeni bir temel müfredat bu tabanı korumalı ve üç yönde güçlendirmeli:
+Bana göre yeni bir temel müfredat bu tabanı korumalı ve üç yönde güçlendirmeli:
 
 1. hıfzı, usûl ilimlerini, ileri akaidi ve ahlak boyutunu müfredatın içine almak;
 2. alet dizisini sadeleştirip kazanılan saati metin derinliğine aktarmak;
 3. her kitap için sayfa planı, ölçme ölçütü ve tanınan bir belge tanımlamak.
 
-Bu öneriler sahadaki hocalarla istişare edilmeden kesinleşmemeli.
+Bu önerilerin sahadaki hocalarla istişare edilmeden kesinleşmemesi gerektiğini de ayrıca belirtmek isterim.
 :::
 
 ::: {.sayfasonu}
